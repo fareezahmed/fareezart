@@ -1,0 +1,24 @@
+/* Site-level additions to the canvas pages: the phone menu (see site-menu.js). */
+.fz-menu-btn { display: none; }
+@media (max-width: 760px) {
+  .fz-menu-btn {
+    display: flex; align-items: center; justify-content: center; flex: none;
+    width: 48px; height: 48px; margin-left: auto; padding: 0;
+    border-radius: 50%; border: 1.5px solid var(--ink); background: transparent; color: var(--ink);
+    cursor: pointer;
+  }
+}
+.fz-menu {
+  display: flex; flex-direction: column; padding: 12px 20px 28px;
+  background: var(--band);
+  --paper: var(--band-paper); --ink: var(--band-ink); --card: var(--band-paper); --muted: var(--band-muted);
+}
+.fz-menu[hidden] { display: none; }
+.fz-menu a {
+  color: var(--on-dark); text-decoration: none;
+  font-family: Fraunces, Georgia, serif; font-size: 34px; line-height: 1.25;
+  padding: 8px 0; border-bottom: 1px solid rgba(245, 239, 228, .14);
+}
+.fz-menu a[aria-current="page"] { color: var(--sun-text); }
+.fz-menu-btn:focus-visible, .fz-menu a:focus-visible { outline: 3px solid var(--brick); outline-offset: 3px; }
+@media (min-width: 761px) { .fz-menu { display: none !important; } }

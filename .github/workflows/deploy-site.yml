@@ -1,0 +1,41 @@
+name: Deploy fareez.art
+
+# Builds site/ and publishes it to fareez.art whenever it changes on main.
+# AWS access comes from the fareez-art-github-deploy role (site/deploy/github-deploy-role.yaml),
+# which only main of this repo can use, and only to upload the site and refresh CloudFront.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - '.github/workflows/deploy-site.yml'
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+concurrency:
+  group: deploy-site
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - uses: aws-actions/configure-aws-credentials@v5
+        with:
+          role-to-assume: arn:aws:iam::180357872521:role/fareez-art-github-deploy
+          aws-region: ap-southeast-2
+      - run: ./deploy/upload.sh

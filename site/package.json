@@ -1,0 +1,17 @@
+{
+  "name": "fareez-art-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static build of the fareez.art redesign (pages designed on the Claude canvas).",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "python3 -m http.server 4410 --directory dist",
+    "forms:dev": "node forms/dev-server.mjs"
+  },
+  "dependencies": {
+    "htmlparser2": "^9.1.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

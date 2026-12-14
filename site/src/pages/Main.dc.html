@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>fareez.art — Home</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&amp;family=Inter:wght@400;500;600&amp;family=Space+Mono&amp;display=swap">
+<style>.fz,.fz.th-bright{--paper:#FFFFFF;--ink:#141414;--muted:#575757;--rule:#E3E3E3;--card:#FFFFFF;--tint:#F2F0EB;--tint2:#FFF6D9;--brick:#D9381A;--brick-text:#C2310D;--brick2:#FF5A36;--sun:#FFD43B;--teal:#2A62F0;--lilac:#3DDC97;--sky:#8FD3FF;--sky2:#C9ECFF;--pink:#FF8FC7;--night:#1E2A78;--night2:#151D58;--night3:#2B3B9C;--muted2:#A8A8A8;--faint:#BDBDBD;--faint2:#8A8A8A;--band:#141414;--band-paper:#FFFFFF;--band-ink:#141414;--on-dark:#FFFFFF;--btn:#141414;--btn-fg:#FFFFFF;--on-strong:#FFFFFF;--on-strong-ink:#141414;--on-pale:#141414;--on-pale-muted:#3D3D3D;--on-pale-paper:#FFFFFF;--on-pale-accent:#A82A0A;--on-pale-rule:rgba(20,20,20,.25);--line:#141414;--art-paper:#FFF8EC;--shadow:#141414;--soft-on-dark:#E3E3E3;--band-muted:#575757;--band-accent:#C2310D;--sun-text:#FFD43B;--sw-bg:#FFFFFF;--sw-fg:#141414;--sw-on-bg:#141414;--sw-on-fg:#FFFFFF}
+.fz.th-dark{--paper:#1B2340;--ink:#F4F1EA;--muted:#B8BDD0;--rule:#36426C;--card:#232D52;--tint:#2C3A63;--tint2:#28345C;--brick:#F29E4C;--brick-text:#F29E4C;--brick2:#F2875A;--sun:#F6E7B4;--teal:#8FA3C7;--lilac:#B9AAEA;--sky:#9CC3E0;--sky2:#C3DAEB;--pink:#E58FA5;--night:#10162E;--night2:#0B1024;--night3:#1E2A4D;--muted2:#9EA4BA;--faint:#8F97B8;--faint2:#7D84A3;--band:#10162E;--band-paper:#F4F1EA;--band-ink:#1B2340;--on-dark:#F4F1EA;--btn:#F4F1EA;--btn-fg:#1B2340;--on-strong:#1B2340;--on-strong-ink:#1B2340;--on-pale:#1B2340;--on-pale-muted:#2E3655;--on-pale-paper:#FBF7EE;--on-pale-accent:#7A3208;--on-pale-rule:rgba(27,35,64,.25);--line:#141A30;--art-paper:#F4EDE0;--shadow:#0B1024;--soft-on-dark:#C9CDDA;--band-muted:#2E3655;--band-accent:#7A3208;--sun-text:#F6E7B4;--sw-bg:#1B2340;--sw-fg:#F4F1EA;--sw-on-bg:#F4F1EA;--sw-on-fg:#1B2340}
+.fz.th-classic{--paper:#FBF8F1;--ink:#2A2A28;--muted:#5E5C56;--rule:#DDD6C8;--card:#FFFFFF;--tint:#EEE8DA;--tint2:#F4EEDF;--brick:#1F4D3A;--brick-text:#1F4D3A;--brick2:#B5523B;--sun:#E3A13B;--teal:#B5523B;--lilac:#DCE6DF;--sky:#CFDDE3;--sky2:#E2EBEE;--pink:#EBCBBA;--night:#23323F;--night2:#1A2630;--night3:#2E4251;--muted2:#ABA698;--faint:#CFC8B8;--faint2:#8E897D;--band:#22332B;--band-paper:#FBF8F1;--band-ink:#2A2A28;--on-dark:#FBF8F1;--btn:#1F4D3A;--btn-fg:#FBF8F1;--on-strong:#FBF8F1;--on-strong-ink:#2A2A28;--on-pale:#2A2A28;--on-pale-muted:#4A4843;--on-pale-paper:#FBF8F1;--on-pale-accent:#1F4D3A;--on-pale-rule:rgba(42,42,40,.25);--line:#2A2A28;--art-paper:#F6F0E2;--shadow:#2A2A28;--soft-on-dark:#DDD6C8;--band-muted:#5E5C56;--band-accent:#1F4D3A;--sun-text:#E3A13B;--sw-bg:#FBF8F1;--sw-fg:#2A2A28;--sw-on-bg:#1F4D3A;--sw-on-fg:#FBF8F1}
+body:has(.th-dark){background:#1B2340}body:has(.th-classic){background:#FBF8F1}
+.fz{transition:background-color .4s,color .4s}
+.fz-theme{display:inline-flex;gap:2px;padding:3px;border:1.5px solid var(--sw-fg);border-radius:999px;background:var(--sw-bg)}.fz-tb{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:0;border-radius:999px;background:transparent;color:var(--sw-fg);font:600 13px Inter,system-ui,sans-serif;cursor:pointer;transition:background-color .2s,color .2s}.fz-tb:hover{background:rgba(127,127,127,.18)}.fz-tb[aria-pressed="true"]{background:var(--sw-on-bg);color:var(--sw-on-fg)}.fz-tb:focus-visible{outline:3px solid var(--sw-fg);outline-offset:2px}.fz-dot{width:12px;height:12px;border-radius:50%;display:block;border:1.5px solid currentColor;box-sizing:border-box}.fz-compact .fz-lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.fz-compact .fz-tb{padding:0 10px}@media (max-width:760px){.fz-tb .fz-lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.fz-tb{padding:0 10px}}
+
+body{margin:0;background:#FFFFFF}
+a{color:var(--ink)}a:hover{color:var(--brick-text)}
+button,input,textarea{font:inherit}
+.card .art{transition:transform .25s ease}.card:hover .art{transform:translateY(-4px) rotate(-.6deg)}
+@media (max-width:760px){.display{font-size:56px!important;letter-spacing:-1.5px!important}.h2{font-size:46px!important}.navlinks{display:none!important}.pad{padding-left:20px!important;padding-right:20px!important}.idx{font-size:32px!important}}
+/* ---- fareez.art motion layer ---- */
+@keyframes mo-rise{from{opacity:0;transform:translateY(.5em)}to{opacity:1;transform:none}}
+@keyframes mo-blink{0%,93%,100%{transform:none}96%{transform:scaleY(.08)}}
+@keyframes mo-tw{0%,100%{opacity:1}50%{opacity:.2}}
+@keyframes mo-bob{0%,100%{rotate:0deg;translate:0 0}50%{rotate:1.6deg;translate:0 -8px}}
+@keyframes mo-bob2{0%,100%{rotate:0deg}50%{rotate:-2.2deg}}
+@keyframes mo-hop{0%,100%{translate:0 0}45%{translate:0 -7px}55%{translate:0 -7px}}
+@keyframes mo-spin{to{transform:rotate(360deg)}}
+@keyframes mo-marq{to{transform:translateX(-50%)}}
+@keyframes mo-drift{from{left:-22%}to{left:108%}}
+@keyframes mo-pulse{0%{box-shadow:0 0 0 0 rgba(245,239,228,.55)}100%{box-shadow:0 0 0 34px rgba(245,239,228,0)}}
+@keyframes mo-wig{0%,100%{rotate:0deg}25%{rotate:-9deg}75%{rotate:9deg}}
+.rise{animation:mo-rise 1s cubic-bezier(.2,.8,.2,1) both}
+.rise em{display:inline-block;animation:mo-rise 1s .2s cubic-bezier(.2,.8,.2,1) both}
+.mo-ready .rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.mo-ready .rv.in{opacity:1;transform:none}
+.bob{animation:mo-bob 6s ease-in-out infinite}
+.bob2{animation:mo-bob2 7s ease-in-out infinite}
+.hop{animation:mo-hop 1.6s ease-in-out infinite}
+.spin{animation:mo-spin 16s linear infinite}
+.pulse{animation:mo-pulse 2.2s ease-out infinite}
+.marq{display:flex;width:max-content;animation:mo-marq 32s linear infinite}
+.marq-wrap:hover .marq{animation-play-state:paused}
+.drift{position:absolute;animation:mo-drift 60s linear infinite}
+svg circle[fill="#fff"],svg circle[fill="var(--line)"]{transform-box:fill-box;transform-origin:center;animation:mo-blink 4.8s infinite}
+svg g[fill="var(--art-paper)"] circle{animation:mo-tw 2.6s ease-in-out infinite}
+svg g[fill="var(--art-paper)"] circle:nth-child(2n){animation-delay:-1.1s}
+svg g[fill="var(--art-paper)"] circle:nth-child(3n){animation-delay:-1.9s}
+div[style*="border: 3px solid var(--ink)"]>svg,div[style*="border: 2.5px solid var(--ink); border-radius: 4px"]>svg{animation:mo-hop 2.4s ease-in-out infinite}
+div[style*="border: 3px solid var(--ink)"]>svg:last-of-type,div[style*="border: 2.5px solid var(--ink); border-radius: 4px"]>svg:last-of-type{animation-delay:-1.2s}
+a[style*="border-radius: 999px"],button[style*="border-radius: 999px"]{transition:transform .35s cubic-bezier(.3,1.7,.5,1),translate .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,background-color .2s}
+a[style*="border-radius: 999px"]:hover,button[style*="border-radius: 999px"]:hover{transform:translateY(-3px) rotate(-1.5deg);box-shadow:0 7px 0 -1px var(--sun)}
+a[style*="border-radius: 999px"]:active,button[style*="border-radius: 999px"]:active{transform:translateY(2px) scale(.96);box-shadow:none}
+.navlinks a{background:linear-gradient(var(--brick),var(--brick)) 0 100%/0 2px no-repeat;transition:background-size .35s cubic-bezier(.2,.8,.2,1),color .2s}
+.navlinks a:hover{background-size:100% 2px}
+[data-tilt]{transform-style:preserve-3d;will-change:transform}
+[data-tilt] svg,[data-tilt] img{transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+[data-tilt]:hover svg,[data-tilt]:hover img{transform:scale(1.06)}
+.svc:hover>svg:first-child{animation:mo-wig .5s ease-in-out}
+.badge:hover .spin{animation-duration:3s}
+.mo-progress{position:fixed;left:0;top:0;width:100%;height:4px;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--brick),var(--sun),var(--teal));z-index:9998;pointer-events:none}
+.mo-cursor{position:fixed;left:0;top:0;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:var(--brick2);mix-blend-mode:multiply;pointer-events:none;z-index:9999;opacity:0;transition:transform .14s ease-out,width .3s,height .3s,margin .3s,opacity .3s;--on-dark: var(--on-strong); --ink: var(--on-strong-ink); --sun-text: var(--on-strong); --paper: var(--band-paper); --card: var(--band-paper); --muted: var(--band-muted); --brick-text: var(--band-accent); color: var(--on-dark)}
+.mo-cursor.on{opacity:.85}
+.mo-cursor.big{width:76px;height:76px;margin:-38px 0 0 -38px;opacity:.3}
+@media (hover:none){.mo-cursor{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.mo-ready .rv{opacity:1!important;transform:none!important}.mo-cursor{display:none}}
+@media print{.mo-ready .rv{opacity:1!important;transform:none!important}}
+
+/* ---- fareez.art fx: doodles, glows, colour effects, loader, theme wipe ---- */
+@keyframes fz-float{0%,100%{transform:translate(0,0) rotate(var(--r,0deg))}33%{transform:translate(12px,-18px) rotate(calc(var(--r,0deg) + 16deg))}66%{transform:translate(-10px,12px) rotate(calc(var(--r,0deg) - 12deg))}}
+@keyframes fz-hue{0%,100%{color:var(--brick)}20%{color:var(--sun)}40%{color:var(--teal)}60%{color:var(--lilac)}80%{color:var(--pink)}}
+@keyframes fz-huebg{0%,100%{background-color:var(--brick)}25%{background-color:var(--sun)}50%{background-color:var(--teal)}75%{background-color:var(--lilac)}}
+@keyframes fz-glow{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-60px,40px) scale(1.18)}100%{transform:translate(40px,-30px) scale(.92)}}
+@keyframes fz-uline{from{background-position:0% 100%}to{background-position:100% 100%}}
+@keyframes fz-shim{from{background-position:0 0}to{background-position:200% 0}}
+.fz-sec{position:relative;isolation:isolate}
+.fz-bg{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.fz-d{position:absolute;display:block;opacity:.5;animation:fz-float var(--dur,14s) ease-in-out var(--del,0s) infinite,fz-hue var(--hd,16s) linear var(--hdel,0s) infinite;translate:calc(var(--mx,0) * var(--z,1) * 1px) calc(var(--my,0) * var(--z,1) * 1px);transition:translate .9s cubic-bezier(.2,.8,.2,1)}
+.fz-d svg{display:block;width:100%;height:100%;overflow:visible}
+.fz-glow{position:absolute;display:block;border-radius:50%;filter:blur(70px);opacity:.32;animation:fz-glow var(--dur,20s) ease-in-out var(--del,0s) infinite alternate,fz-huebg var(--hd,24s) linear var(--hdel,0s) infinite}
+.th-dark .fz-glow{opacity:.22}.th-classic .fz-glow{opacity:.22}.th-dark .fz-d{opacity:.42}.th-classic .fz-d{opacity:.38}
+header a:first-child>span:first-child{animation:fz-huebg 7s ease-in-out infinite}
+h1 em{background:linear-gradient(90deg,var(--sun),var(--pink),var(--teal),var(--lilac),var(--sun)) 0 100%/50% .1em repeat-x;padding-bottom:.04em;animation:fz-uline 5s linear infinite}
+h1.rise em{animation:mo-rise 1s .2s cubic-bezier(.2,.8,.2,1) both,fz-uline 5s linear 1.2s infinite}
+.mo-progress{background:linear-gradient(90deg,var(--brick),var(--sun),var(--teal),var(--lilac),var(--brick)) 0 0/200% 100%!important;animation:fz-shim 3s linear infinite}
+/* navigation loader */
+.fz-loader{position:fixed;inset:0;z-index:10000;pointer-events:none;visibility:hidden;overflow:hidden}
+.fz-loader.fz-in,.fz-loader.fz-out{visibility:visible}
+.fz-b{position:absolute;left:-5%;width:110%;height:26%;transform:translateX(-102%) skewX(-8deg)}
+.fz-b1{top:0;background:var(--brick)}.fz-b2{top:25%;background:var(--sun)}.fz-b3{top:50%;background:var(--teal)}.fz-b4{top:75%;background:var(--lilac)}
+.fz-in .fz-b{animation:fz-bin .55s cubic-bezier(.75,0,.2,1) both}
+.fz-out .fz-b{animation:fz-bout .7s cubic-bezier(.75,0,.2,1) .45s both}
+.fz-b2{animation-delay:.07s!important}.fz-b3{animation-delay:.14s!important}.fz-b4{animation-delay:.21s!important}
+.fz-out .fz-b1{animation-delay:.45s!important}.fz-out .fz-b2{animation-delay:.52s!important}.fz-out .fz-b3{animation-delay:.59s!important}.fz-out .fz-b4{animation-delay:.66s!important}
+@keyframes fz-bin{from{transform:translateX(-102%) skewX(-8deg)}to{transform:translateX(0) skewX(-8deg)}}
+@keyframes fz-bout{from{transform:translateX(0) skewX(-8deg)}to{transform:translateX(102%) skewX(-8deg)}}
+.fz-lc{position:absolute;left:50%;top:clamp(120px,calc(50vh - 100px),360px);display:flex;flex-direction:column;align-items:center;gap:6px;padding:26px 44px 24px;border-radius:32px;background:var(--paper);color:var(--ink);border:2.5px solid var(--ink);box-shadow:7px 7px 0 var(--shadow);transform:translateX(-50%) scale(.5);opacity:0}
+.fz-in .fz-lc{animation:fz-cin .5s .32s cubic-bezier(.3,1.6,.5,1) both}
+.fz-out .fz-lc{animation:fz-cout .35s .2s ease-in both}
+@keyframes fz-cin{from{transform:translateX(-50%) scale(.5) rotate(-6deg);opacity:0}to{transform:translateX(-50%) scale(1) rotate(0);opacity:1}}
+@keyframes fz-cout{from{transform:translateX(-50%) scale(1);opacity:1}to{transform:translateX(-50%) scale(.6) rotate(6deg);opacity:0}}
+.fz-lc .fz-lb{animation:mo-hop .7s ease-in-out infinite}
+.fz-lc .fz-lq{stroke-dasharray:120;animation:fz-lq 1.1s ease-in-out infinite alternate}
+@keyframes fz-lq{from{stroke-dashoffset:120}to{stroke-dashoffset:0}}
+.fz-lt{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:30px;line-height:1}
+.fz-ls{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;opacity:.7}
+.fz-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* theme switch: circular colour wipe from the click point */
+::view-transition-old(root){animation:none}
+::view-transition-new(root){animation:fz-reveal .9s cubic-bezier(.65,0,.25,1)}
+@keyframes fz-reveal{from{clip-path:circle(0px at var(--fx,90%) var(--fy,40px))}to{clip-path:circle(150vmax at var(--fx,90%) var(--fy,40px))}}
+@media (prefers-reduced-motion:reduce){.fz-bg,.fz-loader{display:none!important}}
+</style>
+</helmet>
+<div class="{{themeClass}}" style="background: var(--paper); color: var(--ink); font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.5"><div class="fz-loader" aria-hidden="true"><i class="fz-b fz-b1"></i><i class="fz-b fz-b2"></i><i class="fz-b fz-b3"></i><i class="fz-b fz-b4"></i><div class="fz-lc"><svg width="132" height="88" viewBox="0 0 96 64" aria-hidden="true"><path class="fz-lq" d="M6 54c10-12 18-12 26 0s16 12 26 0 18-12 32-2" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/><g class="fz-lb"><path d="M34 44c-3-14 4-30 15-30s17 12 14 27c-1 5-7 8-14 8s-14-1-15-5z" fill="var(--brick)" stroke="var(--line)" stroke-width="2.5"/><circle cx="44" cy="29" r="4" fill="#fff"/><circle cx="55" cy="29" r="4" fill="#fff"/><circle cx="45" cy="30" r="2" fill="#141414"/><circle cx="56" cy="30" r="2" fill="#141414"/></g></svg><span class="fz-lt">fareez.art</span><span class="fz-ls">Drawing the next page…</span></div></div><div class="fz-sr" role="status" aria-live="polite"></div>
+<div class="mo-progress" aria-hidden="true"></div><div class="mo-cursor" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header style="border-bottom: 1px solid var(--rule)">
+<div class="pad" style="max-width: 1440px; margin: 0 auto; padding: 18px 80px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink)"><span style="width: 20px; height: 20px; border-radius: 50%; background: var(--brick); display: block; --on-dark: var(--on-strong); --ink: var(--on-strong-ink); --sun-text: var(--on-strong); --paper: var(--band-paper); --card: var(--band-paper); --muted: var(--band-muted); --brick-text: var(--band-accent); color: var(--on-dark)"></span><span style="font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 27px">fareez.art</span></a>
+<nav class="navlinks" aria-label="Main" style="display: flex; gap: 40px; font-weight: 500">
+<a href="Work.dc.html" style="text-decoration: none; color: var(--muted)">Work</a>
+<a href="Books.dc.html" style="text-decoration: none; color: var(--muted)">Books</a>
+<a href="Animation.dc.html" style="text-decoration: none; color: var(--muted)">Animation</a>
+<a href="Cartoons.dc.html" style="text-decoration: none; color: var(--muted)">Cartoons</a>
+<a href="Workshops.dc.html" style="text-decoration: none; color: var(--muted)">Workshops</a>
+<a href="About.dc.html" style="text-decoration: none; color: var(--muted)">About</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 16px"><div class="fz-theme" role="group" aria-label="Colour theme"><button type="button" class="fz-tb" onClick="{{setBright}}" aria-pressed="{{brightPressed}}" title="Bright (Crayon Box)"><span class="fz-dot" style="background: #FFD43B" aria-hidden="true"></span><span class="fz-lbl">Bright</span></button><button type="button" class="fz-tb" onClick="{{setDark}}" aria-pressed="{{darkPressed}}" title="Dark (Night Story)"><span class="fz-dot" style="background: #1B2340" aria-hidden="true"></span><span class="fz-lbl">Dark</span></button><button type="button" class="fz-tb" onClick="{{setClassic}}" aria-pressed="{{classicPressed}}" title="Classic (Heritage Ink)"><span class="fz-dot" style="background: #1F4D3A" aria-hidden="true"></span><span class="fz-lbl">Classic</span></button></div>
+<a href="Contact.dc.html" style="text-decoration: none; background: var(--btn); color: var(--on-dark); padding: 14px 26px; border-radius: 999px; font-weight: 600; --on-dark: var(--btn-fg)">Commission me →</a>
+</div>
+</div>
+</header>
+
+<!-- HERO -->
+<section id="top" class="fz-sec pad" style="max-width: 1440px; margin: 0 auto; padding: 72px 80px 64px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 56px"><div class="fz-bg" aria-hidden="true"><span class="fz-d" style="left: 2.4%; top: 13.7%; width: 48px; height: 48px; --r: 22deg; --dur: 11.7s; --del: -0.4s; --hd: 16.5s; --hdel: -0.6s; --z: -1.2"><svg viewBox="0 0 40 40"><path d="M26 5a15 15 0 1 0 9 22A12 12 0 0 1 26 5z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 90.0%; top: 27.9%; width: 57px; height: 57px; --r: -14deg; --dur: 12.2s; --del: -8.0s; --hd: 18.1s; --hdel: -17.0s; --z: 0.6"><svg viewBox="0 0 40 40"><path d="M3 26l6-10 6 10 6-10 6 10 6-10" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="fz-d" style="left: 8.7%; top: 44.8%; width: 51px; height: 51px; --r: -26deg; --dur: 11.6s; --del: -6.2s; --hd: 13.1s; --hdel: -10.3s; --z: 0.6"><svg viewBox="0 0 40 40"><path d="M3 26l6-10 6 10 6-10 6 10 6-10" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="fz-d" style="left: 92.0%; top: 60.4%; width: 48px; height: 48px; --r: 21deg; --dur: 11.6s; --del: -2.2s; --hd: 21.8s; --hdel: -17.2s; --z: -0.7"><svg viewBox="0 0 40 40"><path d="M8 31c-3-12 3-25 13-25s15 10 12 22c-1 5-6 8-12 8S9 36 8 31z" fill="currentColor"/><circle cx="16" cy="19" r="3.3" fill="#fff"/><circle cx="25" cy="19" r="3.3" fill="#fff"/><circle cx="16.7" cy="19.7" r="1.6" fill="#141414"/><circle cx="25.7" cy="19.7" r="1.6" fill="#141414"/></svg></span><span class="fz-d" style="left: 3.0%; top: 69.7%; width: 49px; height: 49px; --r: 19deg; --dur: 16.0s; --del: -8.1s; --hd: 17.9s; --hdel: -10.6s; --z: 1.4"><svg viewBox="0 0 40 40"><path d="M20 6l14 26H6z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="fz-d" style="left: 89.7%; top: 86.7%; width: 59px; height: 59px; --r: -26deg; --dur: 12.2s; --del: -6.8s; --hd: 21.4s; --hdel: -3.2s; --z: 1"><svg viewBox="0 0 40 40"><path d="M20 3l4.9 10.6 11.6 1.3-8.6 7.9 2.4 11.4L20 28.4 9.7 34.2l2.4-11.4L3.5 14.9l11.6-1.3z" fill="currentColor"/></svg></span><span class="fz-glow" style="left: 58%; top: -12%; width: 560px; height: 560px; --dur: 18s; --del: -0s; --hd: 20s; --hdel: -0s"></span><span class="fz-glow" style="left: 78%; top: 40%; width: 440px; height: 440px; --dur: 22s; --del: -5s; --hd: 26s; --hdel: -7s"></span><span class="fz-glow" style="left: 8%; top: 62%; width: 360px; height: 360px; --dur: 26s; --del: -10s; --hd: 32s; --hdel: -14s"></span></div>
+<div style="flex: 1 1 520px; min-width: 0">
+<p style="margin: 0 0 22px; font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--brick-text)">● Illustration · Picture books · Animation · Cartoons</p>
+<h1 class="display rise" style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 112px; line-height: 1; letter-spacing: -3px">Pictures that <em style="display: block; color: var(--brick-text)">tell stories.</em></h1>
+<p style="margin: 32px 0 0; max-width: 560px; font-size: 21px; line-height: 1.55; color: var(--muted)">I'm Fareez — an illustrator, author and animator. I make picture books, short films and cartoons that are a little bit silly and a lot warm-hearted.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px">
+<a href="#work" style="text-decoration: none; background: var(--btn); color: var(--on-dark); padding: 15px 28px; border-radius: 999px; font-weight: 600; --on-dark: var(--btn-fg)">See the work ↓</a>
+<a href="Books.dc.html" style="text-decoration: none; border: 1.5px solid var(--ink); color: var(--ink); padding: 14px 26px; border-radius: 999px; font-weight: 600">Read the books</a>
+</div>
+<div style="margin-top: 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 28px">
+<div style="display: inline-flex; align-items: center; gap: 14px; background: var(--tint); border-radius: 14px; padding: 14px 22px 14px 18px">
+<span style="width: 12px; height: 12px; border-radius: 50%; background: var(--brick); flex: none; --on-dark: var(--on-strong); --ink: var(--on-strong-ink); --sun-text: var(--on-strong); --paper: var(--band-paper); --card: var(--band-paper); --muted: var(--band-muted); --brick-text: var(--band-accent); color: var(--on-dark)"></span>
+<div><div style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase">Now drawing</div><div style="font-size: 16px">A picture book about a moon who can't sleep</div></div>
+</div>
+<a href="Contact.dc.html" class="badge" aria-label="Commissions open — say hello" style="position: relative; flex: none; width: 132px; height: 132px; display: block; text-decoration: none; color: var(--ink)"><svg class="spin" viewBox="0 0 132 132" width="132" height="132" aria-hidden="true" style="display: block"><defs><path id="moBadgeRing" d="M66,66 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text font-family="Space Mono, monospace" font-size="11.5" letter-spacing="3.2" fill="var(--line)"><textpath href="#moBadgeRing">COMMISSIONS OPEN ✷ SAY HELLO ✷ </textPath></text></svg><span aria-hidden="true" style="position: absolute; inset: 34px; border-radius: 50%; background: var(--brick); color: var(--on-dark); display: flex; align-items: center; justify-content: center; font-size: 28px; --on-dark: var(--on-strong); --ink: var(--on-strong-ink); --sun-text: var(--on-strong); --paper: var(--band-paper); --card: var(--band-paper); --muted: var(--band-muted); --brick-text: var(--band-accent)">↗</span></a>
+</div>
+</div>
+
+<div role="img" aria-label="Collage of recent work: a gouache landscape print, a picture book cover and an animation still" style="flex: 1 1 400px; max-width: 520px; position: relative; aspect-ratio: 5 / 6">
+<div data-speed="0.05" style="position: absolute; left: 6%; top: 3%; width: 70%; background: var(--card); padding: 3% 3% 0; box-sizing: border-box; border-radius: 6px; box-shadow: 0 14px 34px rgba(28,27,25,.18); transform: rotate(-3deg)">
+<div style="aspect-ratio: 4 / 5; border-radius: 2px; overflow: hidden">
+<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="400" height="500" fill="var(--sky)"/><circle cx="296" cy="120" r="56" fill="var(--sun)"/><g fill="#fff" opacity=".92"><ellipse cx="112" cy="100" rx="64" ry="29"/><circle cx="93" cy="84" r="24"/><circle cx="128" cy="81" r="31"/></g><path d="M0 310Q100 230 220 300T400 270V500H0Z" fill="#7FB069"/><path d="M0 400Q140 320 280 380T400 360V500H0Z" fill="var(--teal)"/><rect x="76" y="250" width="12" height="70" fill="#6B4A2B"/><circle cx="82" cy="240" r="32" fill="#4E8F4A"/><path d="M228 420v24M252 420v24" stroke="var(--line)" stroke-width="5" stroke-linecap="round"/><ellipse cx="240" cy="400" rx="36" ry="40" fill="var(--brick2)"/><circle cx="227" cy="392" r="9" fill="#fff"/><circle cx="253" cy="392" r="9" fill="#fff"/><circle cx="230" cy="394" r="4.5" fill="var(--line)"/><circle cx="256" cy="394" r="4.5" fill="var(--line)"/><path d="M230 414q10 9 20 0" stroke="var(--line)" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+</div>
+<p style="margin: 0; padding: 12px 2px 14px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted)">Sunday Hills — gouache</p>
+</div>
+<div data-speed="0.16" style="position: absolute; left: 34%; top: 0; width: 22%; height: 5%; background: var(--sun); opacity: .85; transform: rotate(-8deg); --ink: var(--on-pale); --muted: var(--on-pale-muted); --paper: var(--on-pale-paper); --card: var(--on-pale-paper); --brick-text: var(--on-pale-accent); --rule: var(--on-pale-rule); color: var(--ink)"></div>
+<div class="bob" data-speed="0.12" style="position: absolute; right: 0; top: 44%; width: 42%; aspect-ratio: 3 / 4; border-radius: 6px; overflow: hidden; box-shadow: 0 14px 34px rgba(28,27,25,.22); transform: rotate(5deg)">
+<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="400" height="500" fill="var(--night)"/><g fill="var(--art-paper)"><circle cx="40" cy="60" r="2"/><circle cx="110" cy="30" r="1.5"/><circle cx="160" cy="110" r="2.5"/><circle cx="60" cy="190" r="1.5"/><circle cx="370" cy="50" r="2"/><circle cx="350" cy="300" r="1.5"/><circle cx="30" cy="300" r="2"/><circle cx="130" cy="250" r="1.5"/></g><circle cx="250" cy="200" r="110" fill="var(--sun)" opacity=".15"/><circle cx="250" cy="200" r="80" fill="var(--sun)"/><path d="M210 196q11 11 22 0M268 196q11 11 22 0" stroke="var(--line)" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="210" cy="220" r="10" fill="var(--pink)"/><circle cx="290" cy="220" r="10" fill="var(--pink)"/><ellipse cx="250" cy="234" rx="8" ry="10" fill="var(--line)"/><path d="M0 400Q120 330 240 390T400 360V500H0Z" fill="var(--night2)"/><rect x="70" y="340" width="64" height="52" fill="var(--night3)"/><path d="M62 340L102 306L142 340Z" fill="var(--brick2)"/><rect x="90" y="354" width="20" height="20" fill="var(--sun)"/></svg>
+<div style="position: absolute; inset: 0 0 0 7%; padding: 10% 8%; font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 20px; line-height: 1.05; color: var(--on-dark)">The Moon Who Couldn't Sleep</div>
+<div style="position: absolute; left: 0; top: 0; bottom: 0; width: 7%; background: rgba(28,27,25,.25)"></div>
+</div>
+<div class="bob2" data-speed="0.08" style="position: absolute; left: 0; top: 70%; width: 56%; aspect-ratio: 16 / 10; border-radius: 12px; overflow: hidden; box-shadow: 0 14px 34px rgba(28,27,25,.22); transform: rotate(-6deg)">
+<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="400" height="250" fill="var(--sky2)"/><circle cx="330" cy="50" r="26" fill="var(--sun)"/><path d="M0 106Q50 88 100 106T200 106T300 106T400 106V250H0Z" fill="#5FA8A0"/><path d="M0 136Q50 118 100 136T200 136T300 136T400 136V250H0Z" fill="var(--teal)"/><path d="M110 190L150 166V214Z" fill="var(--brick2)"/><ellipse cx="80" cy="190" rx="40" ry="26" fill="var(--brick2)"/><circle cx="62" cy="184" r="7" fill="#fff"/><circle cx="60" cy="185" r="3.5" fill="var(--line)"/><circle cx="200" cy="125" r="36" fill="var(--art-paper)"/><path d="M190 108L220 125L190 142Z" fill="var(--line)"/></svg>
+</div>
+<div class="bob" data-speed="0.24" style="position: absolute; right: 1%; top: 0; width: 24%; aspect-ratio: 1; border-radius: 50%; background: var(--brick); color: var(--on-dark); display: flex; align-items: center; justify-content: center; font-family: Fraunces, Georgia, serif; font-style: italic; font-weight: 600; font-size: 28px; transform: rotate(12deg); --on-dark: var(--on-strong); --ink: var(--on-strong-ink); --sun-text: var(--on-strong); --paper: var(--band-paper); --card: var(--band-paper); --muted: var(--band-muted); --brick-text: var(--band-accent)">hello!</div>
+</div>
+</section>
+
+<!-- TICKER -->
+<div class="marq-wrap" aria-hidden="true" style="background: var(--band); color: var(--on-dark); overflow: hidden; padding: 22px 0; transform: rotate(-1.2deg); margin: 8px -2% 0; position: relative; z-index: 2; --paper: var(--band-paper); --ink: var(--band-ink); --card: var(--band-paper); --muted: var(--band-muted); --brick-text: var(--band-accent)"><div class="marq" style="font-family: Fraunces, Georgia, serif; font-style: italic; font-size: 46px; line-height: 1.1; white-space: nowrap"><span style="display: inline-flex; align-items: center; gap: 30px; padding-right: 30px">Illustration <svg class="spin" width="32" height="32" viewBox="0 0 40 40" aria-hidden="true" style="flex: none"><path d="M20 0L24.5 13L38 9L28 20L38 31L24.5 27L20 40L15.5 27L2 31L12 20L2 9L15.5 13Z" fill="var(--sun)"/></svg></span><span style="display: inline-flex; align-items: center; gap: 30px; padding-right: 30px">Picture books <svg class="spin" width="32" height="32" viewBox="0 0 40 40" aria-hidden="true" style="flex: none"><path d="M20 0L24.5 13L38 9L28 20L38 31L24.5 27L20 40L15.5 27L2 31L12 20L2 9L15.5 13Z" fill="var(--sun)"/></svg></span><span style="display: inline-flex; align-items: center; gap: 30px; padding-right: 30px">Animation <svg class="spin" width="32" height="32" viewBox="0 0 40 40" aria-hidden="true" style="flex: none"><path d="M20 0L24.5 13L38 9L28 20L38 31L24.5 27L20 40L15.5 27L2 31L12 20L2 9L15.5 13Z" fill="var(--sun)"/></svg></span><span style="display: inline-flex; align-items: center; gap: 30px; padding-right: 30px">Cartoons <svg class="spin" width="32" height="32" viewBox="0 0 40 40" aria-hidden="true" style="flex: none"><path d="M20 0L24.5 13L38 9L28 20L38 31L24.5 27L20 40L15.5 27L2 31L12 20L2 9L15.5 13Z" fill="var(--sun)"/></svg></span><span style="display: inline-flex; align-items: center; gap: 30px; padding-right: 30px">Sketchbooks <svg class="spin" width="32" height="32" viewBox="0 0 40 40" aria-hidden="true" style="flex: none"><path d="M20 0L24.5 13L38 9L28 20L38 31L24.5 27L20 40L15.5 27L2 31L12 20L2 9L15.5 13Z" fill="var(--sun)"/></svg></span><span style="display: inline-flex; align-items: center; gap: 30px; padding-right: 30px">Commissions open <svg class="spin" width="32" height="32" viewBox="0 0 40 40" aria-hidden="true" style="flex: none"><path d="M20 0L24.5 13L38 9L28 20L38 31L24.5 27L20 40L15.5 27L2 31L12 20L2 9L15.5 13Z" fill="var(--sun)"/></svg></span><span style="display: inline-flex; align-items: center; gap: 30px; padding-right: 30px">Illustration <svg class="spin" width="32" height="32" viewBox="0 0 40 40" aria-hidden="true" style="flex: none"><path d="M20 0L24.5 13L38 9L28 20L38 31L24.5 27L20 40L15.5 27L2 31L12 20L2 9L15.5 13Z" fill="var(--sun)"/></svg></span><span style="display: inline-flex; align-items: center; gap: 30px; padding-right: 30px">Picture books <svg class="spin" width="32" height="32" viewBox="0 0 40 40" aria-hidden="true" style="flex: none"><path d="M20 0L24.5 13L38 9L28 20L38 31L24.5 27L20 40L15.5 27L2 31L12 20L2 9L15.5 13Z" fill="var(--sun)"/></svg></span><span style="display: inline-flex; align-items: center; gap: 30px; padding-right: 30px">Animation <svg class="spin" width="32" height="32" viewBox="0 0 40 40" aria-hidden="true" style="flex: none"><path d="M20 0L24.5 13L38 9L28 20L38 31L24.5 27L20 40L15.5 27L2 31L12 20L2 9L15.5 13Z" fill="var(--sun)"/></svg></span><span style="display: inline-flex; align-items: center; gap: 30px; padding-right: 30px">Cartoons <svg class="spin" width="32" height="32" viewBox="0 0 40 40" aria-hidden="true" style="flex: none"><path d="M20 0L24.5 13L38 9L28 20L38 31L24.5 27L20 40L15.5 27L2 31L12 20L2 9L15.5 13Z" fill="var(--sun)"/></svg></span><span style="display: inline-flex; align-items: center; gap: 30px; padding-right: 30px">Sketchbooks <svg class="spin" width="32" height="32" viewBox="0 0 40 40" aria-hidden="true" style="flex: none"><path d="M20 0L24.5 13L38 9L28 20L38 31L24.5 27L20 40L15.5 27L2 31L12 20L2 9L15.5 13Z" fill="var(--sun)"/></svg></span><span style="display: inline-flex; align-items: center; gap: 30px; padding-right: 30px">Commissions open <svg class="spin" width="32" height="32" viewBox="0 0 40 40" aria-hidden="true" style="flex: none"><path d="M20 0L24.5 13L38 9L28 20L38 31L24.5 27L20 40L15.5 27L2 31L12 20L2 9L15.5 13Z" fill="var(--sun)"/></svg></span></div></div>
+
+<!-- CATEGORY INDEX + WORK -->
+<section id="work" class="fz-sec pad" style="max-width: 1440px; margin: 0 auto; padding: 0 80px 96px; box-sizing: border-box"><div class="fz-bg" aria-hidden="true"><span class="fz-d" style="left: 8.8%; top: 5.7%; width: 36px; height: 36px; --r: -20deg; --dur: 12.5s; --del: -4.1s; --hd: 18.9s; --hdel: -14.2s; --z: 1.4"><svg viewBox="0 0 40 40"><path d="M8 31c-3-12 3-25 13-25s15 10 12 22c-1 5-6 8-12 8S9 36 8 31z" fill="currentColor"/><circle cx="16" cy="19" r="3.3" fill="#fff"/><circle cx="25" cy="19" r="3.3" fill="#fff"/><circle cx="16.7" cy="19.7" r="1.6" fill="#141414"/><circle cx="25.7" cy="19.7" r="1.6" fill="#141414"/></svg></span><span class="fz-d" style="left: 95.4%; top: 22.1%; width: 60px; height: 60px; --r: -29deg; --dur: 13.3s; --del: -2.2s; --hd: 14.6s; --hdel: -14.8s; --z: -1.2"><svg viewBox="0 0 40 40"><g fill="currentColor"><circle cx="9" cy="12" r="4"/><circle cx="24" cy="9" r="3"/><circle cx="17" cy="27" r="5"/><circle cx="32" cy="24" r="3.5"/></g></svg></span><span class="fz-d" style="left: 0.8%; top: 36.9%; width: 57px; height: 57px; --r: 25deg; --dur: 13.3s; --del: -7.5s; --hd: 13.1s; --hdel: -1.9s; --z: -0.7"><svg viewBox="0 0 40 40"><path d="M26 5a15 15 0 1 0 9 22A12 12 0 0 1 26 5z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 96.2%; top: 60.2%; width: 56px; height: 56px; --r: -30deg; --dur: 16.4s; --del: -1.7s; --hd: 17.5s; --hdel: -7.5s; --z: -1.2"><svg viewBox="0 0 40 40"><g fill="currentColor"><circle cx="9" cy="12" r="4"/><circle cx="24" cy="9" r="3"/><circle cx="17" cy="27" r="5"/><circle cx="32" cy="24" r="3.5"/></g></svg></span><span class="fz-d" style="left: 5.5%; top: 69.6%; width: 47px; height: 47px; --r: -5deg; --dur: 14.0s; --del: -4.7s; --hd: 13.9s; --hdel: -2.3s; --z: 0.6"><svg viewBox="0 0 40 40"><path d="M20 6l14 26H6z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="fz-d" style="left: 89.0%; top: 92.0%; width: 49px; height: 49px; --r: -29deg; --dur: 13.7s; --del: -2.0s; --hd: 21.1s; --hdel: -16.6s; --z: 1"><svg viewBox="0 0 40 40"><path d="M20 3l4.9 10.6 11.6 1.3-8.6 7.9 2.4 11.4L20 28.4 9.7 34.2l2.4-11.4L3.5 14.9l11.6-1.3z" fill="currentColor"/></svg></span></div>
+<div style="border-top: 1px solid var(--rule); padding: 40px 0 44px; display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; flex-wrap: wrap">
+<h2 style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Selected work</h2>
+<div role="group" aria-label="Filter the work" class="idx" style="flex: 1 1 600px; display: flex; flex-wrap: wrap; column-gap: 14px; font-family: Fraunces, Georgia, serif; font-size: 54px; line-height: 1.15; letter-spacing: -1.5px">
+<sc-for list="{{filters}}" as="f" hint-placeholder-count="5">
+<button type="button" onClick="{{f.pick}}" aria-pressed="{{f.pressed}}" style="background: none; border: 0; padding: 0; margin: 0; cursor: pointer; font: inherit; letter-spacing: inherit; color: var(--ink); opacity: {{f.op}}">{{f.label}}</button>
+</sc-for>
+</div>
+<p style="margin: 18px 0 0; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">(Tap to filter)</p>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 48px 28px">
+<sc-if value="{{show.hills}}" hint-placeholder-val="{{ true }}">
+<a href="Work.dc.html" class="card rv" style="flex: 1 1 340px; max-width: 420px; display: flex; flex-direction: column; gap: 14px; text-decoration: none; color: var(--ink)">
+<div class="art" data-tilt style="position: relative; aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden">
+<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="400" height="500" fill="var(--sky)"/><circle cx="296" cy="120" r="56" fill="var(--sun)"/><g fill="#fff" opacity=".92"><ellipse cx="112" cy="100" rx="64" ry="29"/><circle cx="93" cy="84" r="24"/><circle cx="128" cy="81" r="31"/></g><path d="M0 310Q100 230 220 300T400 270V500H0Z" fill="#7FB069"/><path d="M0 400Q140 320 280 380T400 360V500H0Z" fill="var(--teal)"/><rect x="76" y="250" width="12" height="70" fill="#6B4A2B"/><circle cx="82" cy="240" r="32" fill="#4E8F4A"/><path d="M228 420v24M252 420v24" stroke="var(--line)" stroke-width="5" stroke-linecap="round"/><ellipse cx="240" cy="400" rx="36" ry="40" fill="var(--brick2)"/><circle cx="227" cy="392" r="9" fill="#fff"/><circle cx="253" cy="392" r="9" fill="#fff"/><circle cx="230" cy="394" r="4.5" fill="var(--line)"/><circle cx="256" cy="394" r="4.5" fill="var(--line)"/><path d="M230 414q10 9 20 0" stroke="var(--line)" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+<span style="position: absolute; left: 16px; top: 16px; background: var(--paper); border-radius: 999px; padding: 5px 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1px; text-transform: uppercase">Illustration</span>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><div><div style="font-weight: 600; font-size: 19px">Sunday Hills</div><div style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted)">Illustration · Gouache</div></div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></div>
+</a>
+</sc-if>
+
+<sc-if value="{{show.moon}}" hint-placeholder-val="{{ true }}">
+<a href="Book.dc.html" class="card rv" style="flex: 1 1 340px; max-width: 420px; display: flex; flex-direction: column; gap: 14px; text-decoration: none; color: var(--ink)">
+<div class="art" data-tilt style="position: relative; aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden">
+<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="400" height="500" fill="var(--night)"/><g fill="var(--art-paper)"><circle cx="40" cy="60" r="2"/><circle cx="110" cy="30" r="1.5"/><circle cx="160" cy="110" r="2.5"/><circle cx="60" cy="190" r="1.5"/><circle cx="370" cy="50" r="2"/><circle cx="350" cy="300" r="1.5"/><circle cx="30" cy="300" r="2"/><circle cx="130" cy="250" r="1.5"/></g><g fill="var(--sun)"><circle cx="200" cy="40" r="2"/><circle cx="90" cy="130" r="1.5"/><circle cx="380" cy="200" r="2"/></g><circle cx="250" cy="180" r="110" fill="var(--sun)" opacity=".15"/><circle cx="250" cy="180" r="80" fill="var(--sun)"/><path d="M210 176q11 11 22 0M268 176q11 11 22 0" stroke="var(--line)" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="210" cy="200" r="10" fill="var(--pink)"/><circle cx="290" cy="200" r="10" fill="var(--pink)"/><ellipse cx="250" cy="214" rx="8" ry="10" fill="var(--line)"/><g fill="#fff" opacity=".22"><ellipse cx="100" cy="290" rx="60" ry="27"/><circle cx="82" cy="275" r="23"/><circle cx="115" cy="272" r="29"/></g><path d="M0 400Q120 330 240 390T400 360V500H0Z" fill="var(--night2)"/><rect x="70" y="340" width="64" height="52" fill="var(--night3)"/><path d="M62 340L102 306L142 340Z" fill="var(--brick2)"/><rect x="90" y="354" width="20" height="20" fill="var(--sun)"/></svg>
+<span style="position: absolute; left: 16px; top: 16px; background: var(--paper); border-radius: 999px; padding: 5px 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1px; text-transform: uppercase">Picture book</span>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><div><div style="font-weight: 600; font-size: 19px">The Moon Who Couldn't Sleep</div><div style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted)">Picture book · Author + illustrator</div></div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></div>
+</a>
+</sc-if>
+
+<sc-if value="{{show.sea}}" hint-placeholder-val="{{ true }}">
+<a href="Animation.dc.html" class="card rv" style="flex: 1 1 340px; max-width: 420px; display: flex; flex-direction: column; gap: 14px; text-decoration: none; color: var(--ink)">
+<div class="art" data-tilt style="position: relative; aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden">
+<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="400" height="500" fill="var(--sky2)"/><circle cx="320" cy="80" r="34" fill="var(--sun)"/><path d="M0 196Q50 178 100 196T200 196T300 196T400 196V500H0Z" fill="#5FA8A0"/><path d="M0 236Q50 218 100 236T200 236T300 236T400 236V500H0Z" fill="var(--teal)"/><path d="M230 350L274 322V378Z" fill="var(--brick2)"/><ellipse cx="186" cy="350" rx="52" ry="34" fill="var(--brick2)"/><circle cx="164" cy="343" r="9" fill="#fff"/><circle cx="161" cy="344" r="4.5" fill="var(--line)"/><circle cx="118" cy="300" r="8" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="102" cy="272" r="5" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M48 500q14-46 0-92M350 500q-16-40 0-76" stroke="#7FB069" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="200" cy="250" r="36" fill="var(--art-paper)"/><path d="M190 233L220 250L190 267Z" fill="var(--line)"/></svg>
+<span style="position: absolute; left: 16px; top: 16px; background: var(--paper); border-radius: 999px; padding: 5px 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1px; text-transform: uppercase">Animation</span>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><div><div style="font-weight: 600; font-size: 19px">Deep Blue Hello</div><div style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted)">Animated short</div></div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></div>
+</a>
+</sc-if>
+
+<sc-if value="{{show.cat}}" hint-placeholder-val="{{ true }}">
+<a href="Cartoons.dc.html" class="card rv" style="flex: 1 1 340px; max-width: 420px; display: flex; flex-direction: column; gap: 14px; text-decoration: none; color: var(--ink)">
+<div class="art" data-tilt style="position: relative; aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden">
+<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="400" height="500" fill="var(--lilac)"/><rect y="390" width="400" height="110" fill="var(--art-paper)" opacity=".5"/><path d="M288 370C360 364 360 274 328 250" stroke="var(--sun)" stroke-width="22" fill="none" stroke-linecap="round"/><ellipse cx="200" cy="370" rx="84" ry="68" fill="var(--sun)"/><path d="M124 242L140 166L188 206ZM276 242L260 166L212 206Z" fill="var(--sun)"/><circle cx="200" cy="266" r="80" fill="var(--sun)"/><circle cx="170" cy="258" r="16" fill="#fff"/><circle cx="230" cy="258" r="16" fill="#fff"/><circle cx="175" cy="261" r="8" fill="var(--line)"/><circle cx="235" cy="261" r="8" fill="var(--line)"/><path d="M192 286h16l-8 10z" fill="var(--pink)"/><path d="M176 294L112 286M176 302L112 310M224 294L288 286M224 302L288 310" stroke="var(--line)" stroke-width="3" stroke-linecap="round"/><rect x="136" y="330" width="128" height="18" rx="8" fill="var(--brick2)"/></svg>
+<span style="position: absolute; left: 16px; top: 16px; background: var(--paper); border-radius: 999px; padding: 5px 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1px; text-transform: uppercase">Cartoon</span>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><div><div style="font-weight: 600; font-size: 19px">Mrs. Whiskers Goes Out</div><div style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted)">Cartoon character</div></div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></div>
+</a>
+</sc-if>
+
+<sc-if value="{{show.city}}" hint-placeholder-val="{{ true }}">
+<a href="Work.dc.html" class="card rv" style="flex: 1 1 340px; max-width: 420px; display: flex; flex-direction: column; gap: 14px; text-decoration: none; color: var(--ink)">
+<div class="art" data-tilt style="position: relative; aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden">
+<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><defs><pattern id="win" width="22" height="30" patternUnits="userSpaceOnUse"><rect x="6" y="10" width="10" height="13" fill="var(--art-paper)" opacity=".85"/></pattern></defs><rect width="400" height="500" fill="var(--pink)"/><g fill="#fff" opacity=".92"><ellipse cx="110" cy="96" rx="56" ry="25"/><circle cx="92" cy="82" r="21"/><circle cx="124" cy="79" r="27"/></g><path d="M296 150q12 50-6 100" stroke="var(--line)" stroke-width="2" fill="none"/><ellipse cx="296" cy="120" rx="26" ry="32" fill="var(--brick2)"/><rect x="0" y="260" width="68" height="240" fill="var(--teal)"/><rect x="66" y="310" width="68" height="190" fill="var(--sun)"/><rect x="132" y="220" width="68" height="280" fill="var(--brick2)"/><rect x="198" y="290" width="68" height="210" fill="var(--lilac)"/><rect x="264" y="240" width="68" height="260" fill="var(--line)"/><rect x="330" y="330" width="70" height="170" fill="var(--teal)"/><rect x="0" y="260" width="400" height="240" fill="url(#win)"/></svg>
+<span style="position: absolute; left: 16px; top: 16px; background: var(--paper); border-radius: 999px; padding: 5px 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1px; text-transform: uppercase">Editorial</span>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><div><div style="font-weight: 600; font-size: 19px">Paper City</div><div style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted)">Editorial illustration</div></div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></div>
+</a>
+</sc-if>
+
+<sc-if value="{{show.blobs}}" hint-placeholder-val="{{ true }}">
+<a href="Work.dc.html" class="card rv" style="flex: 1 1 340px; max-width: 420px; display: flex; flex-direction: column; gap: 14px; text-decoration: none; color: var(--ink)">
+<div class="art" data-tilt style="position: relative; aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden">
+<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="400" height="500" fill="var(--tint)"/><path d="M60 170C60 80 200 70 220 150C240 230 150 260 110 240C80 226 60 210 60 170Z" fill="var(--brick2)"/><path d="M250 130C260 80 340 80 350 140C356 180 300 200 270 180C254 170 248 150 250 130Z" fill="var(--sun)"/><path d="M170 340C170 260 320 250 340 320C356 380 290 420 230 410C190 404 170 380 170 340Z" fill="var(--teal)"/><path d="M50 380C50 350 110 340 120 380C126 410 90 430 70 420C56 412 50 398 50 380Z" fill="var(--lilac)"/><path d="M30 280q40-30 80 0t80 0t80 0t80 0" stroke="var(--line)" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="245" cy="335" r="11" fill="#fff"/><circle cx="285" cy="335" r="11" fill="#fff"/><circle cx="248" cy="337" r="5" fill="var(--line)"/><circle cx="288" cy="337" r="5" fill="var(--line)"/></svg>
+<span style="position: absolute; left: 16px; top: 16px; background: var(--paper); border-radius: 999px; padding: 5px 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1px; text-transform: uppercase">Sketchbook</span>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><div><div style="font-weight: 600; font-size: 19px">Sketchbook, vol. 7</div><div style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted)">Personal studies</div></div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></div>
+</a>
+</sc-if>
+</div>
+</section>
+
+<!-- PARALLAX SCENE -->
+<section aria-labelledby="scene-h" style="position: relative; height: 660px; overflow: hidden; background: linear-gradient(180deg, #F6C7A8 0%, #F9DCC4 50%, var(--paper) 100%)"><div data-speed="0.3" aria-hidden="true" style="position: absolute; left: 64%; top: 70px; width: 170px; height: 170px; border-radius: 50%; background: var(--sun); box-shadow: 0 0 0 30px rgba(243,182,63,.22), 0 0 0 72px rgba(243,182,63,.1); --ink: var(--on-pale); --muted: var(--on-pale-muted); --paper: var(--on-pale-paper); --card: var(--on-pale-paper); --brick-text: var(--on-pale-accent); --rule: var(--on-pale-rule); color: var(--ink)"></div><svg class="drift" viewBox="0 0 200 80" aria-hidden="true" style="top: 60px; width: 240px; animation-duration: 70s; animation-delay: -10s; opacity: 0.95"><g fill="#fff"><ellipse cx="100" cy="58" rx="92" ry="22"/><circle cx="68" cy="44" r="28"/><circle cx="118" cy="34" r="34"/></g></svg><svg class="drift" viewBox="0 0 200 80" aria-hidden="true" style="top: 150px; width: 160px; animation-duration: 52s; animation-delay: -34s; opacity: 0.8"><g fill="#fff"><ellipse cx="100" cy="58" rx="92" ry="22"/><circle cx="68" cy="44" r="28"/><circle cx="118" cy="34" r="34"/></g></svg><svg class="drift" viewBox="0 0 200 80" aria-hidden="true" style="top: 30px; width: 120px; animation-duration: 44s; animation-delay: -20s; opacity: 0.7"><g fill="#fff"><ellipse cx="100" cy="58" rx="92" ry="22"/><circle cx="68" cy="44" r="28"/><circle cx="118" cy="34" r="34"/></g></svg><div data-speed="0.14" class="pad" style="position: absolute; left: 0; right: 0; top: 120px; padding: 0 80px; text-align: center"><p style="margin: 0 0 14px; font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--brick-text)">● Between projects</p><h2 id="scene-h" class="h2 rv" style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 88px; line-height: 1; letter-spacing: -2.5px">Every picture starts <em style="color: var(--brick-text)">with a walk.</em></h2></div><div data-speed="-0.04" aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: -170px; height: 470px"><svg viewBox="0 0 1440 470" preserveAspectRatio="none" width="100%" height="100%" style="display: block"><path d="M0 150L170 70L330 140L520 50L700 130L880 40L1060 120L1250 60L1440 130V470H0Z" fill="var(--lilac)"/></svg></div><div data-speed="-0.08" aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: -170px; height: 470px"><svg viewBox="0 0 1440 470" preserveAspectRatio="none" width="100%" height="100%" style="display: block"><path d="M0 210Q240 130 480 200T960 190T1440 180V470H0Z" fill="#7FB069"/></svg></div><div data-speed="-0.13" aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: -170px; height: 470px"><svg viewBox="0 0 1440 470" preserveAspectRatio="none" width="100%" height="100%" style="display: block"><path d="M0 260Q300 190 640 250T1440 230V470H0Z" fill="var(--teal)"/></svg></div><div data-speed="-0.18" aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: -170px; height: 470px"><svg viewBox="0 0 1440 470" preserveAspectRatio="none" width="100%" height="100%" style="display: block"><path d="M0 300Q360 250 720 292T1440 284V470H0Z" fill="#1A4A44"/></svg><svg class="hop" width="92" height="92" viewBox="0 0 120 120" style="position: absolute; left: 66%; top: 196px"><path d="M12 120Q2 40 60 22Q118 40 108 120Z" fill="var(--brick2)"/><circle cx="46" cy="62" r="9" fill="#fff"/><circle cx="74" cy="62" r="9" fill="#fff"/><circle cx="49" cy="64" r="4.5" fill="var(--line)"/><circle cx="77" cy="64" r="4.5" fill="var(--line)"/><path d="M48 84Q60 94 72 84" stroke="var(--line)" stroke-width="4" fill="none" stroke-linecap="round"/></svg><svg class="hop" width="70" height="80" viewBox="0 0 100 114" style="position: absolute; left: 72%; top: 206px; animation-delay: -.8s"><path d="M50 30V12" stroke="var(--line)" stroke-width="3"/><circle cx="50" cy="10" r="6" fill="var(--sun)"/><rect x="22" y="30" width="56" height="84" rx="26" fill="#5FA8A0"/><circle cx="39" cy="56" r="7" fill="#fff"/><circle cx="61" cy="56" r="7" fill="#fff"/><circle cx="41" cy="58" r="3.5" fill="var(--line)"/><circle cx="63" cy="58" r="3.5" fill="var(--line)"/></svg></div></section>
+
+<!-- BOOKS -->
+<section class="fz-sec" id="books" style="background: var(--sun); --ink: var(--on-pale); --muted: var(--on-pale-muted); --paper: var(--on-pale-paper); --card: var(--on-pale-paper); --brick-text: var(--on-pale-accent); --rule: var(--on-pale-rule); color: var(--ink)"><div class="fz-bg" aria-hidden="true"><span class="fz-d" style="left: 7.9%; top: 12.4%; width: 51px; height: 51px; --r: 13deg; --dur: 18.8s; --del: -6.9s; --hd: 14.5s; --hdel: -5.9s; --z: 1.4"><svg viewBox="0 0 40 40"><g fill="currentColor"><circle cx="9" cy="12" r="4"/><circle cx="24" cy="9" r="3"/><circle cx="17" cy="27" r="5"/><circle cx="32" cy="24" r="3.5"/></g></svg></span><span class="fz-d" style="left: 93.1%; top: 24.2%; width: 46px; height: 46px; --r: 5deg; --dur: 16.4s; --del: -9.7s; --hd: 20.5s; --hdel: -18.3s; --z: 0.6"><svg viewBox="0 0 40 40"><path d="M20 6l14 26H6z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="fz-d" style="left: 5.3%; top: 37.4%; width: 31px; height: 31px; --r: -14deg; --dur: 11.5s; --del: -1.0s; --hd: 20.9s; --hdel: -8.1s; --z: -0.7"><svg viewBox="0 0 40 40"><g fill="currentColor"><circle cx="9" cy="12" r="4"/><circle cx="24" cy="9" r="3"/><circle cx="17" cy="27" r="5"/><circle cx="32" cy="24" r="3.5"/></g></svg></span><span class="fz-d" style="left: 92.8%; top: 58.6%; width: 39px; height: 39px; --r: 4deg; --dur: 14.7s; --del: -9.9s; --hd: 21.0s; --hdel: -2.5s; --z: 1.4"><svg viewBox="0 0 40 40"><path d="M20 34S5 25 5 14a7.5 7.5 0 0 1 15-2 7.5 7.5 0 0 1 15 2c0 11-15 20-15 20z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 4.8%; top: 74.7%; width: 37px; height: 37px; --r: 9deg; --dur: 16.5s; --del: -1.4s; --hd: 19.6s; --hdel: -8.6s; --z: 0.6"><svg viewBox="0 0 40 40"><path d="M20 6v28M6 20h28" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span><span class="fz-d" style="left: 91.3%; top: 90.2%; width: 45px; height: 45px; --r: 20deg; --dur: 16.7s; --del: -6.7s; --hd: 13.3s; --hdel: -18.5s; --z: -0.7"><svg viewBox="0 0 40 40"><g fill="currentColor"><circle cx="9" cy="12" r="4"/><circle cx="24" cy="9" r="3"/><circle cx="17" cy="27" r="5"/><circle cx="32" cy="24" r="3.5"/></g></svg></span></div>
+<div class="pad" style="max-width: 1440px; margin: 0 auto; padding: 88px 80px 80px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px">
+<div><p style="margin: 0 0 14px; font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase">02 — Books</p>
+<h2 class="h2 rv" style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 80px; line-height: 1; letter-spacing: -2px">My books,<br><em>on Amazon.</em></h2></div>
+<div style="max-width: 440px"><p style="margin: 0 0 22px; font-size: 20px; line-height: 1.55">Picture books about kindness, nature and being proud of who you are — plus a memoir and a novel for grown-ups.</p>
+<a href="Books.dc.html" style="display: inline-block; text-decoration: none; background: var(--btn); color: var(--on-dark); padding: 14px 26px; border-radius: 999px; font-weight: 600; --on-dark: var(--btn-fg)">See all books →</a></div>
+</div>
+<div style="margin-top: 64px; display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: flex-end; border-bottom: 10px solid rgba(28,27,25,.85); padding-bottom: 0">
+<a href="Books.dc.html" data-tilt aria-label="Grandfather's Blessing" style="flex: 0 1 208px; position: relative; aspect-ratio: 5 / 8; border-radius: 6px 6px 0 0; overflow: hidden; box-shadow: 0 18px 40px rgba(28,27,25,.2); text-decoration: none">
+<img src="/_blob/83516490756394472e65ab7101820288" alt="" width="688" height="1100" style="display: block; width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; left: 0; top: 0; bottom: 0; width: 14px; background: rgba(28,27,25,.22)"></span>
+</a>
+<a href="Books.dc.html" data-tilt aria-label="I'm Not a Koala!" style="flex: 0 1 208px; position: relative; aspect-ratio: 1 / 1; border-radius: 6px 6px 0 0; overflow: hidden; box-shadow: 0 18px 40px rgba(28,27,25,.2); text-decoration: none">
+<img src="/_blob/c27367581b15704b9a0315d6cefafe4b" alt="" width="1100" height="1100" style="display: block; width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; left: 0; top: 0; bottom: 0; width: 14px; background: rgba(28,27,25,.22)"></span>
+</a>
+<a href="Books.dc.html" data-tilt aria-label="Every Drop Matters" style="flex: 0 1 208px; position: relative; aspect-ratio: 2 / 3; border-radius: 6px 6px 0 0; overflow: hidden; box-shadow: 0 18px 40px rgba(28,27,25,.2); text-decoration: none">
+<img src="/_blob/f893330cb4dce6ee8b9e5eff3ac2dab4" alt="" width="733" height="1100" style="display: block; width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; left: 0; top: 0; bottom: 0; width: 14px; background: rgba(28,27,25,.22)"></span>
+</a>
+<a href="Books.dc.html" data-tilt aria-label="30 to 13" style="flex: 0 1 208px; position: relative; aspect-ratio: 17 / 25; border-radius: 6px 6px 0 0; overflow: hidden; box-shadow: 0 18px 40px rgba(28,27,25,.2); text-decoration: none">
+<img src="/_blob/88a7e52eacddd79d3f80c835fb2d1ade" alt="" width="748" height="1100" style="display: block; width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; left: 0; top: 0; bottom: 0; width: 14px; background: rgba(28,27,25,.22)"></span>
+</a>
+<a href="Books.dc.html" data-tilt aria-label="World of Worries" style="flex: 0 1 208px; position: relative; aspect-ratio: 5 / 8; border-radius: 6px 6px 0 0; overflow: hidden; box-shadow: 0 18px 40px rgba(28,27,25,.2); text-decoration: none">
+<img src="/_blob/172531b22f352d00598e68a2de2116a6" alt="" width="688" height="1100" style="display: block; width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; left: 0; top: 0; bottom: 0; width: 14px; background: rgba(28,27,25,.22)"></span>
+</a>
+</div>
+</div>
+</section>
+
+<!-- ANIMATION -->
+<section class="fz-sec" id="animation" style="background: var(--band); color: var(--on-dark); --paper: var(--band-paper); --ink: var(--band-ink); --card: var(--band-paper); --muted: var(--band-muted); --brick-text: var(--band-accent)"><div class="fz-bg" aria-hidden="true"><span class="fz-d" style="left: 5.5%; top: 11.5%; width: 44px; height: 44px; --r: -14deg; --dur: 18.9s; --del: -10.7s; --hd: 21.9s; --hdel: -15.3s; --z: 1"><svg viewBox="0 0 40 40"><path d="M20 6v28M6 20h28" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span><span class="fz-d" style="left: 91.9%; top: 26.2%; width: 36px; height: 36px; --r: 2deg; --dur: 11.1s; --del: -2.5s; --hd: 18.1s; --hdel: -16.9s; --z: -1.2"><svg viewBox="0 0 40 40"><path d="M3 26l6-10 6 10 6-10 6 10 6-10" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="fz-d" style="left: 3.8%; top: 36.6%; width: 32px; height: 32px; --r: 2deg; --dur: 18.2s; --del: -0.7s; --hd: 19.9s; --hdel: -1.0s; --z: -0.7"><svg viewBox="0 0 40 40"><path d="M26 5a15 15 0 1 0 9 22A12 12 0 0 1 26 5z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 95.6%; top: 55.0%; width: 54px; height: 54px; --r: -9deg; --dur: 15.7s; --del: -1.5s; --hd: 21.6s; --hdel: -11.1s; --z: -1.2"><svg viewBox="0 0 40 40"><path d="M20 3l4.9 10.6 11.6 1.3-8.6 7.9 2.4 11.4L20 28.4 9.7 34.2l2.4-11.4L3.5 14.9l11.6-1.3z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 4.2%; top: 71.6%; width: 59px; height: 59px; --r: -19deg; --dur: 15.1s; --del: -1.8s; --hd: 12.2s; --hdel: -19.1s; --z: -1.2"><svg viewBox="0 0 40 40"><path d="M26 5a15 15 0 1 0 9 22A12 12 0 0 1 26 5z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 91.9%; top: 87.1%; width: 40px; height: 40px; --r: -13deg; --dur: 14.3s; --del: -5.1s; --hd: 19.5s; --hdel: -18.2s; --z: 1"><svg viewBox="0 0 40 40"><path d="M26 5a15 15 0 1 0 9 22A12 12 0 0 1 26 5z" fill="currentColor"/></svg></span></div>
+<div class="pad" style="max-width: 1440px; margin: 0 auto; padding: 88px 80px; box-sizing: border-box">
+<p style="margin: 0 0 14px; font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted2)">03 — Animation &amp; film</p>
+<h2 class="h2 rv" style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 80px; line-height: 1; letter-spacing: -2px">Moving pictures.</h2>
+<div style="margin-top: 56px; display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 1 1 560px; min-width: 0; position: relative; aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; background: var(--night); --on-dark: var(--on-strong); --ink: var(--on-strong-ink); --sun-text: var(--on-strong); --paper: var(--band-paper); --card: var(--band-paper); --muted: var(--band-muted); --brick-text: var(--band-accent); color: var(--on-dark)">
+<svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="800" height="450" fill="#F6C7A8"/><circle cx="600" cy="130" r="62" fill="var(--sun)"/><g fill="#fff" opacity=".9"><ellipse cx="200" cy="100" rx="80" ry="34"/><circle cx="176" cy="80" r="30"/><circle cx="222" cy="76" r="38"/></g><path d="M0 290Q200 200 420 280T800 250V450H0Z" fill="#7FB069"/><path d="M0 360Q260 290 520 350T800 330V450H0Z" fill="var(--teal)"/><ellipse cx="520" cy="350" rx="40" ry="44" fill="var(--brick2)"/><circle cx="506" cy="342" r="10" fill="#fff"/><circle cx="534" cy="342" r="10" fill="#fff"/><circle cx="509" cy="344" r="5" fill="var(--line)"/><circle cx="537" cy="344" r="5" fill="var(--line)"/><rect y="350" width="800" height="100" fill="var(--line)" opacity=".35"/></svg>
+<span style="position: absolute; left: 24px; top: 24px; background: var(--paper); color: var(--ink); border-radius: 999px; padding: 6px 14px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1px; text-transform: uppercase">Showreel</span>
+<button type="button" aria-label="Play showreel" style="position: absolute; left: 50%; top: 50%; width: 96px; height: 96px; margin: -48px 0 0 -48px; border: 0; border-radius: 50%; background: var(--paper); cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5L20 12L7 19.5Z" fill="var(--ink)"/></svg></button>
+<div style="position: absolute; left: 24px; right: 24px; bottom: 22px; height: 4px; border-radius: 2px; background: rgba(245,239,228,.3)"><div style="width: 32%; height: 4px; border-radius: 2px; background: var(--sun); --ink: var(--on-pale); --muted: var(--on-pale-muted); --paper: var(--on-pale-paper); --card: var(--on-pale-paper); --brick-text: var(--on-pale-accent); --rule: var(--on-pale-rule); color: var(--ink)"></div></div>
+</div>
+<div style="flex: 1 1 340px; display: flex; flex-direction: column">
+<a href="Animation.dc.html" style="display: flex; gap: 20px; align-items: center; padding: 0 0 20px; border-bottom: 1px solid rgba(245,239,228,.15); text-decoration: none; color: var(--on-dark)">
+<span style="flex: none; width: 168px; aspect-ratio: 14 / 9; border-radius: 10px; overflow: hidden"><svg viewBox="0 0 168 108" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="168" height="108" fill="var(--sky2)"/><path d="M0 50Q21 42 42 50T84 50T126 50T168 50V108H0Z" fill="var(--teal)"/><ellipse cx="60" cy="80" rx="20" ry="13" fill="var(--brick2)"/><circle cx="84" cy="54" r="18" fill="var(--art-paper)"/><path d="M79 46L93 54L79 62Z" fill="var(--line)"/></svg></span>
+<span><span style="display: block; font-weight: 600; font-size: 18px">Deep Blue Hello</span><span style="display: block; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted2)">Animated short</span></span></a>
+<a href="Animation.dc.html" style="display: flex; gap: 20px; align-items: center; padding: 20px 0; border-bottom: 1px solid rgba(245,239,228,.15); text-decoration: none; color: var(--on-dark)">
+<span style="flex: none; width: 168px; aspect-ratio: 14 / 9; border-radius: 10px; overflow: hidden"><svg viewBox="0 0 168 108" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="168" height="108" fill="var(--lilac)"/><circle cx="60" cy="62" r="30" fill="var(--sun)"/><path d="M36 46L40 22L56 36ZM84 46L80 22L64 36Z" fill="var(--sun)"/><circle cx="114" cy="54" r="18" fill="var(--art-paper)"/><path d="M109 46L123 54L109 62Z" fill="var(--line)"/></svg></span>
+<span><span style="display: block; font-weight: 600; font-size: 18px">Mrs. Whiskers: The Pilot</span><span style="display: block; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted2)">Cartoon episode</span></span></a>
+<a href="Animation.dc.html" style="display: flex; gap: 20px; align-items: center; padding: 20px 0; text-decoration: none; color: var(--on-dark)">
+<span style="flex: none; width: 168px; aspect-ratio: 14 / 9; border-radius: 10px; overflow: hidden"><svg viewBox="0 0 168 108" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="168" height="108" fill="var(--night)"/><circle cx="110" cy="44" r="26" fill="var(--sun)"/><path d="M0 90Q50 70 100 86T168 80V108H0Z" fill="var(--night2)"/><circle cx="60" cy="54" r="18" fill="var(--art-paper)"/><path d="M55 46L69 54L55 62Z" fill="var(--line)"/></svg></span>
+<span><span style="display: block; font-weight: 600; font-size: 18px">The Moon Who Couldn't Sleep</span><span style="display: block; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted2)">Book trailer</span></span></a>
+<a href="#animation" style="margin-top: auto; padding-top: 24px; color: var(--sun-text); font-weight: 600; text-decoration: none">All films on YouTube ↗</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CARTOONS -->
+<section id="cartoons" class="fz-sec pad" style="max-width: 1440px; margin: 0 auto; padding: 96px 80px; box-sizing: border-box"><div class="fz-bg" aria-hidden="true"><span class="fz-d" style="left: 8.3%; top: 13.5%; width: 30px; height: 30px; --r: 22deg; --dur: 19.0s; --del: -1.7s; --hd: 14.9s; --hdel: -8.3s; --z: 1.4"><svg viewBox="0 0 40 40"><path d="M26 5a15 15 0 1 0 9 22A12 12 0 0 1 26 5z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 88.3%; top: 23.0%; width: 31px; height: 31px; --r: -15deg; --dur: 14.2s; --del: -5.4s; --hd: 12.4s; --hdel: -0.0s; --z: 0.6"><svg viewBox="0 0 40 40"><path d="M8 31c-3-12 3-25 13-25s15 10 12 22c-1 5-6 8-12 8S9 36 8 31z" fill="currentColor"/><circle cx="16" cy="19" r="3.3" fill="#fff"/><circle cx="25" cy="19" r="3.3" fill="#fff"/><circle cx="16.7" cy="19.7" r="1.6" fill="#141414"/><circle cx="25.7" cy="19.7" r="1.6" fill="#141414"/></svg></span><span class="fz-d" style="left: 1.3%; top: 47.0%; width: 57px; height: 57px; --r: 23deg; --dur: 19.0s; --del: -5.9s; --hd: 21.4s; --hdel: -1.7s; --z: -0.7"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="4"/></svg></span><span class="fz-d" style="left: 94.7%; top: 57.6%; width: 30px; height: 30px; --r: 30deg; --dur: 13.7s; --del: -8.6s; --hd: 19.4s; --hdel: -1.8s; --z: -1.2"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="4"/></svg></span><span class="fz-d" style="left: 3.7%; top: 79.4%; width: 57px; height: 57px; --r: 6deg; --dur: 15.3s; --del: -9.8s; --hd: 18.2s; --hdel: -17.0s; --z: -0.7"><svg viewBox="0 0 40 40"><path d="M20 34S5 25 5 14a7.5 7.5 0 0 1 15-2 7.5 7.5 0 0 1 15 2c0 11-15 20-15 20z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 90.7%; top: 92.0%; width: 37px; height: 37px; --r: 0deg; --dur: 16.9s; --del: -1.9s; --hd: 13.2s; --hdel: -8.7s; --z: 1"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="4"/></svg></span></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div><p style="margin: 0 0 14px; font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">04 — Cartoons</p>
+<h2 class="h2 rv" style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 80px; line-height: 1; letter-spacing: -2px">Weekly strips.</h2></div>
+<span style="background: var(--sun); border-radius: 999px; padding: 10px 18px; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.2px; text-transform: uppercase; --ink: var(--on-pale); --muted: var(--on-pale-muted); --paper: var(--on-pale-paper); --card: var(--on-pale-paper); --brick-text: var(--on-pale-accent); --rule: var(--on-pale-rule); color: var(--ink)">New every Friday</span>
+</div>
+<div role="img" aria-label="Four-panel comic. Blob asks: Pip, what are you drawing? Pip: A cat. Blob, looking at the drawing: it looks like a potato. Pip: It's a cat who LOVES potatoes." style="margin-top: 48px; display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 260px; position: relative; height: 320px; border: 3px solid var(--ink); border-radius: 4px; background: var(--tint2); overflow: hidden">
+<div style="position: absolute; left: 16px; right: 16px; top: 18px; background: var(--card); border: 2.5px solid var(--ink); border-radius: 20px; padding: 12px 14px; text-align: center; font-weight: 600; font-size: 15px; line-height: 1.3">Pip, what are you drawing?</div>
+<svg width="110" height="110" viewBox="0 0 120 120" aria-hidden="true" style="position: absolute; left: 20px; bottom: 0"><path d="M12 120Q2 40 60 22Q118 40 108 120Z" fill="var(--brick2)"/><circle cx="46" cy="62" r="9" fill="#fff"/><circle cx="74" cy="62" r="9" fill="#fff"/><circle cx="49" cy="64" r="4.5" fill="var(--line)"/><circle cx="77" cy="64" r="4.5" fill="var(--line)"/><path d="M48 82Q60 94 72 82" stroke="var(--line)" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+<svg width="96" height="96" viewBox="0 0 100 100" aria-hidden="true" style="position: absolute; right: 22px; bottom: 0"><path d="M50 30V12" stroke="var(--line)" stroke-width="3"/><circle cx="50" cy="10" r="6" fill="var(--sun)"/><rect x="22" y="30" width="56" height="70" rx="26" fill="var(--teal)"/><circle cx="39" cy="56" r="7" fill="#fff"/><circle cx="61" cy="56" r="7" fill="#fff"/><circle cx="41" cy="58" r="3.5" fill="var(--line)"/><circle cx="63" cy="58" r="3.5" fill="var(--line)"/></svg>
+</div>
+<div style="flex: 1 1 260px; position: relative; height: 320px; border: 3px solid var(--ink); border-radius: 4px; background: #F3E8F6; overflow: hidden; --ink: var(--on-pale); --muted: var(--on-pale-muted); --paper: var(--on-pale-paper); --card: var(--on-pale-paper); --brick-text: var(--on-pale-accent); --rule: var(--on-pale-rule); color: var(--ink)">
+<div style="position: absolute; left: 90px; right: 16px; top: 18px; background: var(--card); border: 2.5px solid var(--ink); border-radius: 20px; padding: 12px 14px; text-align: center; font-weight: 600; font-size: 15px; line-height: 1.3">A cat.</div>
+<svg width="110" height="110" viewBox="0 0 120 120" aria-hidden="true" style="position: absolute; left: 20px; bottom: 0"><path d="M12 120Q2 40 60 22Q118 40 108 120Z" fill="var(--brick2)"/><circle cx="46" cy="62" r="9" fill="#fff"/><circle cx="74" cy="62" r="9" fill="#fff"/><circle cx="52" cy="62" r="4.5" fill="var(--line)"/><circle cx="80" cy="62" r="4.5" fill="var(--line)"/><path d="M50 84h20" stroke="var(--line)" stroke-width="4" stroke-linecap="round"/></svg>
+<svg width="96" height="96" viewBox="0 0 100 100" aria-hidden="true" style="position: absolute; right: 22px; bottom: 0"><path d="M50 30V12" stroke="var(--line)" stroke-width="3"/><circle cx="50" cy="10" r="6" fill="var(--sun)"/><rect x="22" y="30" width="56" height="70" rx="26" fill="var(--teal)"/><circle cx="39" cy="56" r="7" fill="#fff"/><circle cx="61" cy="56" r="7" fill="#fff"/><circle cx="41" cy="58" r="3.5" fill="var(--line)"/><circle cx="63" cy="58" r="3.5" fill="var(--line)"/><path d="M42 74Q50 80 58 74" stroke="var(--line)" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+</div>
+<div style="flex: 1 1 260px; position: relative; height: 320px; border: 3px solid var(--ink); border-radius: 4px; background: #E6F2F1; overflow: hidden; --ink: var(--on-pale); --muted: var(--on-pale-muted); --paper: var(--on-pale-paper); --card: var(--on-pale-paper); --brick-text: var(--on-pale-accent); --rule: var(--on-pale-rule); color: var(--ink)">
+<div style="position: absolute; left: 16px; right: 16px; top: 18px; background: var(--card); border: 2.5px solid var(--ink); border-radius: 20px; padding: 12px 14px; text-align: center; font-weight: 600; font-size: 15px; line-height: 1.3">…it looks like a potato.</div>
+<svg width="120" height="120" viewBox="0 0 100 100" aria-hidden="true" style="position: absolute; right: 30px; top: 110px; transform: rotate(4deg)"><rect x="6" y="6" width="88" height="88" fill="#fff" stroke="var(--line)" stroke-width="2"/><path d="M28 42L34 26L42 38ZM58 38L66 26L72 42Z" fill="#B8925F"/><ellipse cx="50" cy="58" rx="28" ry="22" fill="#B8925F"/><circle cx="40" cy="54" r="3" fill="var(--line)"/><circle cx="60" cy="54" r="3" fill="var(--line)"/><circle cx="34" cy="68" r="2" fill="#8B6A44"/><circle cx="64" cy="70" r="2" fill="#8B6A44"/></svg>
+<svg width="96" height="96" viewBox="0 0 120 120" aria-hidden="true" style="position: absolute; left: 18px; bottom: 0"><path d="M12 120Q2 40 60 22Q118 40 108 120Z" fill="var(--brick2)"/><circle cx="46" cy="62" r="9" fill="#fff"/><circle cx="74" cy="62" r="9" fill="#fff"/><circle cx="49" cy="64" r="4.5" fill="var(--line)"/><circle cx="77" cy="64" r="4.5" fill="var(--line)"/><ellipse cx="60" cy="86" rx="8" ry="10" fill="var(--line)"/></svg>
+</div>
+<div style="flex: 1 1 260px; position: relative; height: 320px; border: 3px solid var(--ink); border-radius: 4px; background: #FBEDE6; overflow: hidden; --ink: var(--on-pale); --muted: var(--on-pale-muted); --paper: var(--on-pale-paper); --card: var(--on-pale-paper); --brick-text: var(--on-pale-accent); --rule: var(--on-pale-rule); color: var(--ink)">
+<div style="position: absolute; left: 16px; right: 16px; top: 18px; background: var(--card); border: 2.5px solid var(--ink); border-radius: 20px; padding: 12px 14px; text-align: center; font-weight: 600; font-size: 15px; line-height: 1.3">It's a cat who LOVES potatoes.</div>
+<svg width="110" height="110" viewBox="0 0 120 120" aria-hidden="true" style="position: absolute; left: 20px; bottom: 0"><path d="M12 120Q2 40 60 22Q118 40 108 120Z" fill="var(--brick2)"/><path d="M38 62q8-8 16 0M66 62q8-8 16 0" stroke="var(--line)" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M46 80Q60 96 74 80" stroke="var(--line)" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+<svg width="96" height="96" viewBox="0 0 100 100" aria-hidden="true" style="position: absolute; right: 22px; bottom: 0"><path d="M50 30V12" stroke="var(--line)" stroke-width="3"/><circle cx="50" cy="10" r="6" fill="var(--sun)"/><rect x="22" y="30" width="56" height="70" rx="26" fill="var(--teal)"/><path d="M33 56q6-6 12 0M55 56q6-6 12 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M40 72Q50 82 60 72" stroke="var(--line)" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+</div>
+</div>
+<div style="margin-top: 20px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px">
+<span style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Blob &amp; Pip — sample strip</span>
+<a href="Cartoons.dc.html" style="font-weight: 600; text-decoration: none">Read the archive →</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="fz-sec" id="about" style="background: var(--tint)"><div class="fz-bg" aria-hidden="true"><span class="fz-d" style="left: 5.7%; top: 11.2%; width: 31px; height: 31px; --r: -16deg; --dur: 15.9s; --del: -3.6s; --hd: 15.8s; --hdel: -7.3s; --z: -1.2"><svg viewBox="0 0 40 40"><path d="M3 26l6-10 6 10 6-10 6 10 6-10" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="fz-d" style="left: 90.6%; top: 25.9%; width: 35px; height: 35px; --r: 0deg; --dur: 18.3s; --del: -4.0s; --hd: 13.9s; --hdel: -18.9s; --z: -1.2"><svg viewBox="0 0 40 40"><path d="M8 31c-3-12 3-25 13-25s15 10 12 22c-1 5-6 8-12 8S9 36 8 31z" fill="currentColor"/><circle cx="16" cy="19" r="3.3" fill="#fff"/><circle cx="25" cy="19" r="3.3" fill="#fff"/><circle cx="16.7" cy="19.7" r="1.6" fill="#141414"/><circle cx="25.7" cy="19.7" r="1.6" fill="#141414"/></svg></span><span class="fz-d" style="left: 7.3%; top: 44.8%; width: 54px; height: 54px; --r: -20deg; --dur: 14.5s; --del: -9.9s; --hd: 13.4s; --hdel: -3.5s; --z: -0.7"><svg viewBox="0 0 40 40"><path d="M20 6v28M6 20h28" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span><span class="fz-d" style="left: 91.0%; top: 58.5%; width: 58px; height: 58px; --r: -20deg; --dur: 18.4s; --del: -10.6s; --hd: 20.3s; --hdel: -4.2s; --z: -1.2"><svg viewBox="0 0 40 40"><path d="M20 34S5 25 5 14a7.5 7.5 0 0 1 15-2 7.5 7.5 0 0 1 15 2c0 11-15 20-15 20z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 3.2%; top: 70.0%; width: 53px; height: 53px; --r: -17deg; --dur: 18.5s; --del: -6.1s; --hd: 17.7s; --hdel: -6.4s; --z: 1"><svg viewBox="0 0 40 40"><path d="M20 3l4.9 10.6 11.6 1.3-8.6 7.9 2.4 11.4L20 28.4 9.7 34.2l2.4-11.4L3.5 14.9l11.6-1.3z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 91.9%; top: 88.9%; width: 33px; height: 33px; --r: -8deg; --dur: 15.5s; --del: -10.3s; --hd: 12.5s; --hdel: -15.1s; --z: -1.2"><svg viewBox="0 0 40 40"><path d="M20 6l14 26H6z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></div>
+<div class="pad" style="max-width: 1440px; margin: 0 auto; padding: 88px 80px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div data-picture-slot style="flex: 0 1 440px; aspect-ratio: 11 / 13; border-radius: 22px; background: #D9C9AE; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted); --ink: var(--on-pale); --muted: var(--on-pale-muted); --paper: var(--on-pale-paper); --card: var(--on-pale-paper); --brick-text: var(--on-pale-accent); --rule: var(--on-pale-rule)">Portrait of Fareez</div>
+<div style="flex: 1 1 480px; min-width: 0">
+<p style="margin: 0 0 14px; font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">05 — About</p>
+<h2 class="h2 rv" style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 72px; line-height: 1; letter-spacing: -2px">Hi, I'm Fareez.</h2>
+<p style="margin: 28px 0 0; max-width: 680px; font-size: 21px; line-height: 1.55">I've been drawing since I could hold a crayon, and I never stopped. Today I write and illustrate picture books, animate short films, and draw a weekly cartoon strip.</p>
+<p style="margin: 18px 0 0; max-width: 680px; font-size: 21px; line-height: 1.55; color: var(--muted)">Everything starts by hand — pencil, ink and gouache — then comes to life in Procreate, After Effects and Blender.</p>
+<div style="margin-top: 44px; display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 140px; border-top: 1.5px solid var(--ink); padding-top: 14px"><div style="font-weight: 600">Illustration</div><div style="font-size: 14px; color: var(--muted)">Editorial, posters, packaging</div></div>
+<div style="flex: 1 1 140px; border-top: 1.5px solid var(--ink); padding-top: 14px"><div style="font-weight: 600">Picture books</div><div style="font-size: 14px; color: var(--muted)">Author + illustrator</div></div>
+<div style="flex: 1 1 140px; border-top: 1.5px solid var(--ink); padding-top: 14px"><div style="font-weight: 600">Animation</div><div style="font-size: 14px; color: var(--muted)">Shorts, trailers, loops</div></div>
+<div style="flex: 1 1 140px; border-top: 1.5px solid var(--ink); padding-top: 14px"><div style="font-weight: 600">Cartoons</div><div style="font-size: 14px; color: var(--muted)">Strips + characters</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- WORKSHOPS -->
+<section class="fz-sec" id="workshops" style="background: var(--lilac); --ink: var(--on-pale); --muted: var(--on-pale-muted); --paper: var(--on-pale-paper); --card: var(--on-pale-paper); --brick-text: var(--on-pale-accent); --rule: var(--on-pale-rule); color: var(--ink)"><div class="fz-bg" aria-hidden="true"><span class="fz-d" style="left: 2.9%; top: 2.8%; width: 33px; height: 33px; --r: 11deg; --dur: 18.8s; --del: -5.7s; --hd: 12.5s; --hdel: -10.2s; --z: -0.7"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="4"/></svg></span><span class="fz-d" style="left: 88.4%; top: 28.7%; width: 37px; height: 37px; --r: -17deg; --dur: 12.6s; --del: -2.1s; --hd: 14.4s; --hdel: -1.5s; --z: 1.4"><svg viewBox="0 0 40 40"><path d="M20 6l14 26H6z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="fz-d" style="left: 6.3%; top: 46.7%; width: 35px; height: 35px; --r: 12deg; --dur: 14.4s; --del: -9.8s; --hd: 13.6s; --hdel: -1.4s; --z: 1.4"><svg viewBox="0 0 40 40"><path d="M3 26l6-10 6 10 6-10 6 10 6-10" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="fz-d" style="left: 92.3%; top: 60.3%; width: 50px; height: 50px; --r: -20deg; --dur: 12.5s; --del: -9.8s; --hd: 13.2s; --hdel: -15.6s; --z: 0.6"><svg viewBox="0 0 40 40"><g fill="currentColor"><circle cx="9" cy="12" r="4"/><circle cx="24" cy="9" r="3"/><circle cx="17" cy="27" r="5"/><circle cx="32" cy="24" r="3.5"/></g></svg></span><span class="fz-d" style="left: 0.7%; top: 75.0%; width: 36px; height: 36px; --r: -5deg; --dur: 17.8s; --del: -0.9s; --hd: 12.6s; --hdel: -6.6s; --z: -1.2"><svg viewBox="0 0 40 40"><path d="M20 34S5 25 5 14a7.5 7.5 0 0 1 15-2 7.5 7.5 0 0 1 15 2c0 11-15 20-15 20z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 93.7%; top: 92.0%; width: 37px; height: 37px; --r: -5deg; --dur: 12.7s; --del: -10.0s; --hd: 18.9s; --hdel: -1.0s; --z: 1"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="4"/></svg></span></div>
+<div class="pad" style="max-width: 1440px; margin: 0 auto; padding: 88px 80px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0">
+<p style="margin: 0 0 14px; font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase">Learn with me</p>
+<h2 class="h2 rv" style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 76px; line-height: 1; letter-spacing: -2px">Mentoring &amp; <em>workshops.</em></h2>
+<p style="margin: 22px 0 0; max-width: 520px; font-size: 20px; line-height: 1.55">One-to-one mentoring for illustrators and first-time authors, and hands-on drawing workshops for schools, libraries and teams.</p>
+<a href="Workshops.dc.html" style="display: inline-block; margin-top: 32px; text-decoration: none; background: var(--btn); color: var(--on-dark); padding: 14px 26px; border-radius: 999px; font-weight: 600; --on-dark: var(--btn-fg)">See mentoring &amp; workshops →</a>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-wrap: wrap; gap: 20px">
+<a href="Workshops.dc.html#mentoring" class="rv" data-tilt style="flex: 1 1 240px; background: var(--band); color: var(--on-dark); border-radius: 24px; padding: 32px; text-decoration: none; min-height: 240px; display: flex; flex-direction: column; justify-content: space-between; --paper: var(--band-paper); --ink: var(--band-ink); --card: var(--band-paper); --muted: var(--band-muted); --brick-text: var(--band-accent)"><svg class="bob" width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="30" r="18" fill="var(--sun)"/><circle cx="44" cy="38" r="14" fill="var(--brick2)"/><circle cx="19" cy="27" r="3.5" fill="var(--line)"/><circle cx="29" cy="27" r="3.5" fill="var(--line)"/><circle cx="40" cy="36" r="3" fill="#fff"/><circle cx="49" cy="36" r="3" fill="#fff"/></svg><span><span style="display: block; font-family: Fraunces, Georgia, serif; font-size: 34px; line-height: 1.05">1:1 mentoring</span><span style="display: block; margin-top: 8px; color: var(--soft-on-dark)">Portfolios, picture-book dummies, getting published on Amazon.</span></span></a>
+<a href="Workshops.dc.html#workshops" class="rv" data-tilt style="flex: 1 1 240px; background: var(--sun); color: var(--ink); border-radius: 24px; padding: 32px; text-decoration: none; min-height: 240px; display: flex; flex-direction: column; justify-content: space-between; --ink: var(--on-pale); --muted: var(--on-pale-muted); --paper: var(--on-pale-paper); --card: var(--on-pale-paper); --brick-text: var(--on-pale-accent); --rule: var(--on-pale-rule)"><svg class="bob2" width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="36" rx="4" fill="var(--art-paper)" stroke="var(--line)" stroke-width="2.5"/><path d="M16 38q8-16 16-4t16-10" stroke="var(--brick)" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M24 48l-6 10M40 48l6 10" stroke="var(--line)" stroke-width="2.5" stroke-linecap="round"/></svg><span><span style="display: block; font-family: Fraunces, Georgia, serif; font-size: 34px; line-height: 1.05">Workshops</span><span style="display: block; margin-top: 8px">Read-alouds, live drawing and make-your-own-book sessions.</span></span></a>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="fz-sec" id="contact" style="background: var(--brick); color: var(--on-dark); --on-dark: var(--on-strong); --ink: var(--on-strong-ink); --sun-text: var(--on-strong); --paper: var(--band-paper); --card: var(--band-paper); --muted: var(--band-muted); --brick-text: var(--band-accent)"><div class="fz-bg" aria-hidden="true"><span class="fz-d" style="left: 1.7%; top: 3.5%; width: 43px; height: 43px; --r: 9deg; --dur: 14.6s; --del: -7.9s; --hd: 22.0s; --hdel: -19.6s; --z: -0.7"><svg viewBox="0 0 40 40"><path d="M20 6v28M6 20h28" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span><span class="fz-d" style="left: 89.2%; top: 27.2%; width: 45px; height: 45px; --r: 11deg; --dur: 12.6s; --del: -5.9s; --hd: 18.7s; --hdel: -7.6s; --z: -1.2"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="4"/></svg></span><span class="fz-d" style="left: 3.0%; top: 38.6%; width: 49px; height: 49px; --r: 22deg; --dur: 15.7s; --del: -2.7s; --hd: 18.6s; --hdel: -2.2s; --z: -1.2"><svg viewBox="0 0 40 40"><path d="M3 26l6-10 6 10 6-10 6 10 6-10" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="fz-d" style="left: 95.2%; top: 64.3%; width: 56px; height: 56px; --r: 1deg; --dur: 13.3s; --del: -0.0s; --hd: 20.6s; --hdel: -8.3s; --z: 1.4"><svg viewBox="0 0 40 40"><path d="M20 3l4.9 10.6 11.6 1.3-8.6 7.9 2.4 11.4L20 28.4 9.7 34.2l2.4-11.4L3.5 14.9l11.6-1.3z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 8.2%; top: 79.0%; width: 53px; height: 53px; --r: 15deg; --dur: 16.3s; --del: -10.8s; --hd: 20.5s; --hdel: -2.4s; --z: 0.6"><svg viewBox="0 0 40 40"><g fill="currentColor"><circle cx="9" cy="12" r="4"/><circle cx="24" cy="9" r="3"/><circle cx="17" cy="27" r="5"/><circle cx="32" cy="24" r="3.5"/></g></svg></span><span class="fz-d" style="left: 92.3%; top: 89.1%; width: 55px; height: 55px; --r: -18deg; --dur: 12.3s; --del: -4.3s; --hd: 16.0s; --hdel: -9.0s; --z: -0.7"><svg viewBox="0 0 40 40"><path d="M8 31c-3-12 3-25 13-25s15 10 12 22c-1 5-6 8-12 8S9 36 8 31z" fill="currentColor"/><circle cx="16" cy="19" r="3.3" fill="#fff"/><circle cx="25" cy="19" r="3.3" fill="#fff"/><circle cx="16.7" cy="19.7" r="1.6" fill="#141414"/><circle cx="25.7" cy="19.7" r="1.6" fill="#141414"/></svg></span></div>
+<div class="pad" style="max-width: 1440px; margin: 0 auto; padding: 88px 80px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 64px">
+<div style="flex: 1 1 520px; min-width: 0">
+<p style="margin: 0 0 14px; font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase">06 — Commissions</p>
+<h2 class="h2 rv" style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 76px; line-height: 1; letter-spacing: -2px">Got a story that needs pictures?</h2>
+<a href="mailto:hello@fareez.art" style="display: inline-block; margin-top: 40px; font-family: Fraunces, Georgia, serif; font-style: italic; font-size: 40px; color: var(--on-dark); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 8px">hello@fareez.art</a>
+</div>
+<form style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 26px" onSubmit="{{noSubmit}}">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px">Your name<input type="text" name="name" style="background: transparent; border: 0; border-bottom: 1.5px solid rgba(245,239,228,.7); color: var(--on-dark); font-size: 18px; padding: 8px 0; outline-color: var(--sun)"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px">Email<input type="email" name="email" style="background: transparent; border: 0; border-bottom: 1.5px solid rgba(245,239,228,.7); color: var(--on-dark); font-size: 18px; padding: 8px 0; outline-color: var(--sun)"></label>
+<fieldset style="border: 0; margin: 0; padding: 0">
+<legend style="padding: 0; margin-bottom: 12px; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.2px; text-transform: uppercase">What are we making?</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{kinds}}" as="k" hint-placeholder-count="5">
+<button type="button" onClick="{{k.pick}}" aria-pressed="{{k.pressed}}" style="min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1.5px solid var(--on-dark); background: {{k.bg}}; color: {{k.fg}}; font-weight: 600; font-size: 14px; cursor: pointer">{{k.label}}</button>
+</sc-for>
+</div>
+</fieldset>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px">Tell me about it<textarea name="message" rows="3" style="background: transparent; border: 0; border-bottom: 1.5px solid rgba(245,239,228,.7); color: var(--on-dark); font-size: 18px; padding: 8px 0; resize: vertical; outline-color: var(--sun)"></textarea></label>
+<button type="submit" style="align-self: flex-start; min-height: 52px; padding: 0 30px; border: 0; border-radius: 999px; background: var(--btn); color: var(--on-dark); font-weight: 600; font-size: 16px; cursor: pointer; --on-dark: var(--btn-fg)">Send it →</button>
+</form>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: var(--band); color: var(--on-dark); --paper: var(--band-paper); --ink: var(--band-ink); --card: var(--band-paper); --muted: var(--band-muted); --brick-text: var(--band-accent)">
+<div class="pad" style="max-width: 1440px; margin: 0 auto; padding: 48px 80px 36px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; padding-bottom: 28px; border-bottom: 1px solid rgba(245,239,228,.12)">
+<span style="display: flex; align-items: center; gap: 10px"><span style="width: 20px; height: 20px; border-radius: 50%; background: var(--brick); display: block; --on-dark: var(--on-strong); --ink: var(--on-strong-ink); --sun-text: var(--on-strong); --paper: var(--band-paper); --card: var(--band-paper); --muted: var(--band-muted); --brick-text: var(--band-accent); color: var(--on-dark)"></span><span style="font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 27px">fareez.art</span></span>
+<nav aria-label="Social" style="display: flex; flex-wrap: wrap; gap: 28px; font-family: 'Space Mono', monospace; font-size: 14px">
+<a href="#top" style="color: var(--on-dark); text-decoration: none">Instagram ↗</a><a href="#top" style="color: var(--on-dark); text-decoration: none">YouTube ↗</a><a href="#top" style="color: var(--on-dark); text-decoration: none">Behance ↗</a><a href="#top" style="color: var(--on-dark); text-decoration: none">TikTok ↗</a>
+</nav>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 22px; font-size: 14px; color: var(--muted2)">
+<span>© 2026 Fareez. Drawn by hand, mostly.</span><a href="#top" style="color: var(--muted2); text-decoration: none">Back to top ↑</a>
+</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":7490}}'>
+class Component extends DCLogic {
+  componentDidMount() {
+    this._themeInit();
+    this._fxInit();
+    this._moStop = this._motion();
+  }
+  componentWillUnmount() {
+    this._themeStop();
+    if (this._fxStop) this._fxStop();
+    if (this._moStop) this._moStop();
+  }
+  _motion() {
+    const doc = document;
+    const win = window;
+    const offs = [];
+    const on = (t, ev, fn, o) => { t.addEventListener(ev, fn, o); offs.push(() => t.removeEventListener(ev, fn, o)); };
+    const reduce = !!(win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    doc.documentElement.classList.add('mo-ready');
+    const se = () => doc.scrollingElement || doc.documentElement;
+
+    // Reveal on scroll, staggered among siblings; also catches cards re-rendered by filters.
+    const seen = new WeakSet();
+    const io = (!reduce && 'IntersectionObserver' in win)
+      ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' })
+      : null;
+    if (io) offs.push(() => io.disconnect());
+    const scan = () => {
+      doc.querySelectorAll('.rv').forEach((el) => {
+        if (seen.has(el)) return;
+        seen.add(el);
+        const sib = el.parentNode ? Array.prototype.filter.call(el.parentNode.children, (c) => c.classList && c.classList.contains('rv')) : [];
+        el.style.transitionDelay = (Math.max(0, sib.indexOf(el)) % 6) * 90 + 'ms';
+        if (io) io.observe(el); else el.classList.add('in');
+      });
+    };
+    scan();
+    const revealAll = () => doc.querySelectorAll('.rv').forEach((el) => el.classList.add('in'));
+    const t0 = win.setTimeout(() => { if (se().scrollHeight <= (win.innerHeight || 0) + 40) revealAll(); }, 700);
+    offs.push(() => win.clearTimeout(t0));
+    on(win, 'beforeprint', revealAll);
+
+    // Parallax ([data-speed], measured against the parent) and the scroll progress bar.
+    let ticking = false;
+    const base = new WeakMap();
+    const update = () => {
+      ticking = false;
+      const h = win.innerHeight || 800;
+      doc.querySelectorAll('[data-speed]').forEach((el) => {
+        const sp = parseFloat(el.getAttribute('data-speed')) || 0;
+        const r = el.parentElement.getBoundingClientRect();
+        const c = r.top + r.height / 2 - h / 2;
+        if (!base.has(el)) base.set(el, Math.max(0, Math.min(c, h / 2)));
+        const d = Math.max(-h, Math.min(h, c - base.get(el)));
+        el.style.translate = '0 ' + (-d * sp).toFixed(1) + 'px';
+      });
+      const pr = doc.querySelector('.mo-progress');
+      if (pr) {
+        const s = se();
+        const max = s.scrollHeight - h;
+        pr.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, s.scrollTop / max) : 0) + ')';
+      }
+    };
+    const onScroll = () => { if (!ticking) { ticking = true; win.requestAnimationFrame(update); } };
+    if (!reduce) {
+      on(doc, 'scroll', onScroll, { passive: true, capture: true });
+      on(win, 'resize', onScroll);
+      update();
+    }
+
+    if ('MutationObserver' in win) {
+      const mo = new MutationObserver(() => { scan(); onScroll(); });
+      mo.observe(doc.body, { childList: true, subtree: true });
+      offs.push(() => mo.disconnect());
+    }
+
+    // Pointer: cursor blob, 3D tilt on [data-tilt], magnetic pill buttons.
+    if (!reduce) {
+      const cur = doc.querySelector('.mo-cursor');
+      let tiltEl = null;
+      let magEl = null;
+      const resetTilt = () => { if (tiltEl) { tiltEl.style.transition = 'transform .6s cubic-bezier(.2,.8,.2,1)'; tiltEl.style.transform = ''; tiltEl = null; } };
+      const resetMag = () => { if (magEl) { magEl.style.translate = ''; magEl = null; } };
+      on(doc, 'pointermove', (e) => {
+        if (e.pointerType && e.pointerType !== 'mouse') return;
+        const tg = e.target && e.target.closest ? e.target : null;
+        if (cur) {
+          cur.classList.add('on');
+          cur.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)';
+          cur.classList.toggle('big', !!(tg && tg.closest('a,button')));
+        }
+        const t = tg ? tg.closest('[data-tilt]') : null;
+        if (tiltEl && tiltEl !== t) resetTilt();
+        if (t) {
+          const r = t.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - 0.5;
+          const y = (e.clientY - r.top) / r.height - 0.5;
+          t.style.transition = 'transform .12s ease-out';
+          t.style.transform = 'perspective(900px) rotateY(' + (x * 12).toFixed(2) + 'deg) rotateX(' + (-y * 12).toFixed(2) + 'deg) translateY(-6px)';
+          tiltEl = t;
+        }
+        const m = tg ? tg.closest('a[style*="border-radius: 999px"],button[style*="border-radius: 999px"]') : null;
+        if (magEl && magEl !== m) resetMag();
+        if (m) {
+          const r = m.getBoundingClientRect();
+          m.style.translate = ((e.clientX - r.left - r.width / 2) * 0.22).toFixed(1) + 'px ' + ((e.clientY - r.top - r.height / 2) * 0.35).toFixed(1) + 'px';
+          magEl = m;
+        }
+      }, { passive: true });
+      on(doc.documentElement, 'mouseleave', () => { if (cur) cur.classList.remove('on'); resetTilt(); resetMag(); });
+    }
+
+    return () => offs.forEach((f) => f());
+  }
+  constructor(props) {
+    super(props);
+    this.state = { filter: 'All', kind: 'Illustration' };
+  }
+  _pageVals() {
+    const f = this.state.filter;
+    const cats = ['All', 'Illustration', 'Picture books', 'Animation', 'Cartoons'];
+    const filters = cats.map((c, i) => ({
+      label: c + (i < cats.length - 1 ? ',' : ''),
+      op: c === f ? 1 : 0.22,
+      pressed: c === f ? 'true' : 'false',
+      pick: () => this.setState({ filter: c }),
+    }));
+    const on = (cat) => f === 'All' || f === cat;
+    const show = {
+      hills: on('Illustration'),
+      moon: on('Picture books'),
+      sea: on('Animation'),
+      cat: on('Cartoons'),
+      city: on('Illustration'),
+      blobs: on('Illustration'),
+    };
+    const k = this.state.kind;
+    const kinds = ['Illustration', 'Picture book', 'Animation', 'Cartoon', 'Something else'].map((label) => ({
+      label,
+      bg: label === k ? 'var(--on-dark)' : 'transparent',
+      fg: label === k ? 'var(--band)' : 'var(--on-dark)',
+      pressed: label === k ? 'true' : 'false',
+      pick: () => this.setState({ kind: label }),
+    }));
+    return { filters, show, kinds, noSubmit: (e) => { if (e && e.preventDefault) e.preventDefault(); } };
+  }
+
+  _fxInit() {
+    const doc = document, win = window, SELF = 'Main.dc.html';
+    const reduce = !!(win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    const L = doc.querySelector('.fz-loader'), sr = doc.querySelector('.fz-sr');
+    const timers = [];
+    const later = (fn, ms) => { timers.push(win.setTimeout(fn, ms)); };
+    const out = () => { if (!L) return; L.classList.remove('fz-in'); L.classList.add('fz-out'); later(() => L.classList.remove('fz-out'), 1500); if (sr) sr.textContent = ''; };
+    let came = false;
+    try { came = win.sessionStorage.getItem('fz-nav') === '1'; win.sessionStorage.removeItem('fz-nav'); } catch (e) {}
+    if (L && came && !reduce) { L.classList.add('fz-in'); later(out, 260); }
+    const onClick = (e) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a || a.target === '_blank') return;
+      const href = a.getAttribute('href') || '';
+      const page = href.split('#')[0];
+      if (!/\.dc\.html$/.test(page) || page === SELF) return;
+      try { win.sessionStorage.setItem('fz-nav', '1'); } catch (err) {}
+      if (!L || reduce) return;
+      L.classList.remove('fz-out'); void L.offsetWidth; L.classList.add('fz-in');
+      if (sr) sr.textContent = 'Loading page';
+      later(out, 1800);
+    };
+    // Doodles drift a little against the pointer.
+    let raf = 0, px = 0, py = 0;
+    const onMove = (e) => {
+      px = ((e.clientX / (win.innerWidth || 1)) - 0.5) * -24; py = ((e.clientY / (win.innerHeight || 1)) - 0.5) * -24;
+      if (!raf) raf = win.requestAnimationFrame(() => { raf = 0; const st = doc.documentElement.style; st.setProperty('--mx', px.toFixed(1)); st.setProperty('--my', py.toFixed(1)); });
+    };
+    doc.addEventListener('click', onClick, true);
+    if (!reduce) doc.addEventListener('mousemove', onMove, { passive: true });
+    this._fxStop = () => { doc.removeEventListener('click', onClick, true); doc.removeEventListener('mousemove', onMove); timers.forEach((t) => win.clearTimeout(t)); if (raf) win.cancelAnimationFrame(raf); };
+  }
+  _themeInit() {
+    let t = 'bright';
+    try { t = window.localStorage.getItem('fz-theme') || 'bright'; } catch (e) {}
+    if (t !== (this.state && this.state.theme)) this.setState({ theme: t });
+    this._onThemeStore = (e) => { if (e.key === 'fz-theme' && e.newValue) this.setState({ theme: e.newValue }); };
+    try { window.addEventListener('storage', this._onThemeStore); } catch (e) {}
+  }
+  _themeStop() {
+    try { window.removeEventListener('storage', this._onThemeStore); } catch (e) {}
+  }
+  _setTheme(t, e) {
+    const doc = document, win = window;
+    try { win.localStorage.setItem('fz-theme', t); } catch (err) {}
+    const cur = (this.state && this.state.theme) || 'bright';
+    const reduce = !!(win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    if (t === cur || reduce || typeof doc.startViewTransition !== 'function') { this.setState({ theme: t }); return; }
+    const x = e && typeof e.clientX === 'number' && e.clientX ? e.clientX : (win.innerWidth || 1200) - 160;
+    const y = e && typeof e.clientY === 'number' && e.clientY ? e.clientY : 40;
+    doc.documentElement.style.setProperty('--fx', x + 'px');
+    doc.documentElement.style.setProperty('--fy', y + 'px');
+    try {
+      doc.startViewTransition(() => new Promise((res) => { this.setState({ theme: t }); win.requestAnimationFrame(() => win.requestAnimationFrame(res)); }));
+    } catch (err) { this.setState({ theme: t }); }
+  }
+  _themeVals() {
+    const t = (this.state && this.state.theme) || 'bright';
+    return {
+      themeClass: 'fz th-' + t,
+      brightPressed: t === 'bright' ? 'true' : 'false',
+      darkPressed: t === 'dark' ? 'true' : 'false',
+      classicPressed: t === 'classic' ? 'true' : 'false',
+      setBright: (e) => this._setTheme('bright', e),
+      setDark: (e) => this._setTheme('dark', e),
+      setClassic: (e) => this._setTheme('classic', e),
+    };
+  }
+  renderVals() {
+    return Object.assign({}, this._pageVals(), this._themeVals());
+  }
+}
+</script>
+</body>
+</html>
