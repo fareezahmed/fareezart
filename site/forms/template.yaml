@@ -1,0 +1,133 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: >-
+  fareez.art form service. A Lambda function URL receives the Contact and Workshops forms and emails
+  them through Amazon SES from the fareez.art domain. Deploy with forms/deploy.sh (it also uploads
+  the code in index.mjs; the inline code below is only a placeholder).
+
+Parameters:
+  ToAddress:
+    Type: String
+    Description: Inbox that receives form messages.
+  FromAddress:
+    Type: String
+    Default: website@fareez.art
+    Description: Sender address. Must be on the Domain below; it needs no mailbox.
+  Domain:
+    Type: String
+    Default: fareez.art
+  HostedZoneId:
+    Type: String
+    Default: Z05784891F9028QDZOZL7
+    Description: Route 53 hosted zone for the domain (used for the SES DKIM records).
+  AllowedOrigins:
+    Type: CommaDelimitedList
+    Default: https://fareez.art,https://www.fareez.art
+    Description: Web pages allowed to post the forms.
+
+Resources:
+  # Lets SES send as anything@fareez.art; the DKIM records below prove the domain is ours.
+  EmailIdentity:
+    Type: AWS::SES::EmailIdentity
+    Properties:
+      EmailIdentity: !Ref Domain
+
+  DkimRecords:
+    Type: AWS::Route53::RecordSetGroup
+    Properties:
+      HostedZoneId: !Ref HostedZoneId
+      RecordSets:
+        - Name: !GetAtt EmailIdentity.DkimDNSTokenName1
+          Type: CNAME
+          TTL: '1800'
+          ResourceRecords: [!GetAtt EmailIdentity.DkimDNSTokenValue1]
+        - Name: !GetAtt EmailIdentity.DkimDNSTokenName2
+          Type: CNAME
+          TTL: '1800'
+          ResourceRecords: [!GetAtt EmailIdentity.DkimDNSTokenValue2]
+        - Name: !GetAtt EmailIdentity.DkimDNSTokenName3
+          Type: CNAME
+          TTL: '1800'
+          ResourceRecords: [!GetAtt EmailIdentity.DkimDNSTokenValue3]
+
+  FunctionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal: { Service: lambda.amazonaws.com }
+            Action: sts:AssumeRole
+            Condition:
+              StringEquals: { 'aws:SourceAccount': !Ref AWS::AccountId }
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole
+      Policies:
+        - PolicyName: send-from-domain
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: ses:SendEmail
+                Resource: !Sub arn:${AWS::Partition}:ses:${AWS::Region}:${AWS::AccountId}:identity/${Domain}
+
+  Function:
+    Type: AWS::Lambda::Function
+    Properties:
+      Description: fareez.art Contact and Workshops forms → email
+      Runtime: nodejs22.x
+      Architectures: [arm64]
+      Handler: index.handler
+      MemorySize: 256
+      Timeout: 10
+      ReservedConcurrentExecutions: 5 # caps cost if someone floods the endpoint
+      Role: !GetAtt FunctionRole.Arn
+      Environment:
+        Variables:
+          TO_ADDRESS: !Ref ToAddress
+          FROM_ADDRESS: !Ref FromAddress
+          ALLOWED_ORIGINS: !Join [',', !Ref AllowedOrigins]
+      Code:
+        ZipFile: |
+          exports.handler = async () => ({ statusCode: 503, body: '{"ok":false,"error":"Not deployed yet"}' });
+
+  FunctionLogs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub /aws/lambda/${Function}
+      RetentionInDays: 30
+
+  FunctionUrl:
+    Type: AWS::Lambda::Url
+    Properties:
+      TargetFunctionArn: !GetAtt Function.Arn
+      AuthType: NONE
+      Cors:
+        AllowOrigins: !Ref AllowedOrigins
+        AllowMethods: [POST]
+        AllowHeaders: [content-type]
+        MaxAge: 86400
+
+  # A public function URL needs both permissions.
+  UrlInvokePermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref Function
+      Action: lambda:InvokeFunctionUrl
+      Principal: '*'
+      FunctionUrlAuthType: NONE
+
+  FunctionInvokePermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref Function
+      Action: lambda:InvokeFunction
+      Principal: '*'
+      InvokedViaFunctionUrl: true
+
+Outputs:
+  FunctionName:
+    Value: !Ref Function
+  FormEndpoint:
+    Description: Goes in forms/endpoint.txt so the site build points the forms at it.
+    Value: !GetAtt FunctionUrl.FunctionUrl

@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>fareez.art — Books</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&amp;family=Inter:wght@400;500;600&amp;family=Space+Mono&amp;display=swap">
+<style>.fz,.fz.th-bright{--paper:#FFFFFF;--ink:#141414;--muted:#575757;--rule:#E3E3E3;--card:#FFFFFF;--tint:#F2F0EB;--tint2:#FFF6D9;--brick:#D9381A;--brick-text:#C2310D;--brick2:#FF5A36;--sun:#FFD43B;--teal:#2A62F0;--lilac:#3DDC97;--sky:#8FD3FF;--sky2:#C9ECFF;--pink:#FF8FC7;--night:#1E2A78;--night2:#151D58;--night3:#2B3B9C;--muted2:#A8A8A8;--faint:#BDBDBD;--faint2:#8A8A8A;--band:#141414;--band-paper:#FFFFFF;--band-ink:#141414;--on-dark:#FFFFFF;--btn:#141414;--btn-fg:#FFFFFF;--on-strong:#FFFFFF;--on-strong-ink:#141414;--on-pale:#141414;--on-pale-muted:#3D3D3D;--on-pale-paper:#FFFFFF;--on-pale-accent:#A82A0A;--on-pale-rule:rgba(20,20,20,.25);--line:#141414;--art-paper:#FFF8EC;--shadow:#141414;--soft-on-dark:#E3E3E3;--band-muted:#575757;--band-accent:#C2310D;--sun-text:#FFD43B;--sw-bg:#FFFFFF;--sw-fg:#141414;--sw-on-bg:#141414;--sw-on-fg:#FFFFFF}
+.fz.th-dark{--paper:#1B2340;--ink:#F4F1EA;--muted:#B8BDD0;--rule:#36426C;--card:#232D52;--tint:#2C3A63;--tint2:#28345C;--brick:#F29E4C;--brick-text:#F29E4C;--brick2:#F2875A;--sun:#F6E7B4;--teal:#8FA3C7;--lilac:#B9AAEA;--sky:#9CC3E0;--sky2:#C3DAEB;--pink:#E58FA5;--night:#10162E;--night2:#0B1024;--night3:#1E2A4D;--muted2:#9EA4BA;--faint:#8F97B8;--faint2:#7D84A3;--band:#10162E;--band-paper:#F4F1EA;--band-ink:#1B2340;--on-dark:#F4F1EA;--btn:#F4F1EA;--btn-fg:#1B2340;--on-strong:#1B2340;--on-strong-ink:#1B2340;--on-pale:#1B2340;--on-pale-muted:#2E3655;--on-pale-paper:#FBF7EE;--on-pale-accent:#7A3208;--on-pale-rule:rgba(27,35,64,.25);--line:#141A30;--art-paper:#F4EDE0;--shadow:#0B1024;--soft-on-dark:#C9CDDA;--band-muted:#2E3655;--band-accent:#7A3208;--sun-text:#F6E7B4;--sw-bg:#1B2340;--sw-fg:#F4F1EA;--sw-on-bg:#F4F1EA;--sw-on-fg:#1B2340}
+.fz.th-classic{--paper:#FBF8F1;--ink:#2A2A28;--muted:#5E5C56;--rule:#DDD6C8;--card:#FFFFFF;--tint:#EEE8DA;--tint2:#F4EEDF;--brick:#1F4D3A;--brick-text:#1F4D3A;--brick2:#B5523B;--sun:#E3A13B;--teal:#B5523B;--lilac:#DCE6DF;--sky:#CFDDE3;--sky2:#E2EBEE;--pink:#EBCBBA;--night:#23323F;--night2:#1A2630;--night3:#2E4251;--muted2:#ABA698;--faint:#CFC8B8;--faint2:#8E897D;--band:#22332B;--band-paper:#FBF8F1;--band-ink:#2A2A28;--on-dark:#FBF8F1;--btn:#1F4D3A;--btn-fg:#FBF8F1;--on-strong:#FBF8F1;--on-strong-ink:#2A2A28;--on-pale:#2A2A28;--on-pale-muted:#4A4843;--on-pale-paper:#FBF8F1;--on-pale-accent:#1F4D3A;--on-pale-rule:rgba(42,42,40,.25);--line:#2A2A28;--art-paper:#F6F0E2;--shadow:#2A2A28;--soft-on-dark:#DDD6C8;--band-muted:#5E5C56;--band-accent:#1F4D3A;--sun-text:#E3A13B;--sw-bg:#FBF8F1;--sw-fg:#2A2A28;--sw-on-bg:#1F4D3A;--sw-on-fg:#FBF8F1}
+body:has(.th-dark){background:#1B2340}body:has(.th-classic){background:#FBF8F1}
+.fz{transition:background-color .4s,color .4s}
+.fz-theme{display:inline-flex;gap:2px;padding:3px;border:1.5px solid var(--sw-fg);border-radius:999px;background:var(--sw-bg)}.fz-tb{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:0;border-radius:999px;background:transparent;color:var(--sw-fg);font:600 13px Inter,system-ui,sans-serif;cursor:pointer;transition:background-color .2s,color .2s}.fz-tb:hover{background:rgba(127,127,127,.18)}.fz-tb[aria-pressed="true"]{background:var(--sw-on-bg);color:var(--sw-on-fg)}.fz-tb:focus-visible{outline:3px solid var(--sw-fg);outline-offset:2px}.fz-dot{width:12px;height:12px;border-radius:50%;display:block;border:1.5px solid currentColor;box-sizing:border-box}.fz-compact .fz-lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.fz-compact .fz-tb{padding:0 10px}@media (max-width:760px){.fz-tb .fz-lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.fz-tb{padding:0 10px}}
+
+body{margin:0;background:#FFFFFF}
+a{color:var(--ink)}a:hover{color:var(--brick-text)}
+@media (max-width:760px){.display{font-size:56px!important;letter-spacing:-1.5px!important}.h2{font-size:40px!important}.navlinks{display:none!important}.pad{padding-left:20px!important;padding-right:20px!important}}
+/* ---- fareez.art motion layer ---- */
+@keyframes mo-rise{from{opacity:0;transform:translateY(.5em)}to{opacity:1;transform:none}}
+@keyframes mo-blink{0%,93%,100%{transform:none}96%{transform:scaleY(.08)}}
+@keyframes mo-tw{0%,100%{opacity:1}50%{opacity:.2}}
+@keyframes mo-bob{0%,100%{rotate:0deg;translate:0 0}50%{rotate:1.6deg;translate:0 -8px}}
+@keyframes mo-bob2{0%,100%{rotate:0deg}50%{rotate:-2.2deg}}
+@keyframes mo-hop{0%,100%{translate:0 0}45%{translate:0 -7px}55%{translate:0 -7px}}
+@keyframes mo-spin{to{transform:rotate(360deg)}}
+@keyframes mo-marq{to{transform:translateX(-50%)}}
+@keyframes mo-drift{from{left:-22%}to{left:108%}}
+@keyframes mo-pulse{0%{box-shadow:0 0 0 0 rgba(245,239,228,.55)}100%{box-shadow:0 0 0 34px rgba(245,239,228,0)}}
+@keyframes mo-wig{0%,100%{rotate:0deg}25%{rotate:-9deg}75%{rotate:9deg}}
+.rise{animation:mo-rise 1s cubic-bezier(.2,.8,.2,1) both}
+.rise em{display:inline-block;animation:mo-rise 1s .2s cubic-bezier(.2,.8,.2,1) both}
+.mo-ready .rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.mo-ready .rv.in{opacity:1;transform:none}
+.bob{animation:mo-bob 6s ease-in-out infinite}
+.bob2{animation:mo-bob2 7s ease-in-out infinite}
+.hop{animation:mo-hop 1.6s ease-in-out infinite}
+.spin{animation:mo-spin 16s linear infinite}
+.pulse{animation:mo-pulse 2.2s ease-out infinite}
+.marq{display:flex;width:max-content;animation:mo-marq 32s linear infinite}
+.marq-wrap:hover .marq{animation-play-state:paused}
+.drift{position:absolute;animation:mo-drift 60s linear infinite}
+svg circle[fill="#fff"],svg circle[fill="var(--line)"]{transform-box:fill-box;transform-origin:center;animation:mo-blink 4.8s infinite}
+svg g[fill="var(--art-paper)"] circle{animation:mo-tw 2.6s ease-in-out infinite}
+svg g[fill="var(--art-paper)"] circle:nth-child(2n){animation-delay:-1.1s}
+svg g[fill="var(--art-paper)"] circle:nth-child(3n){animation-delay:-1.9s}
+div[style*="border: 3px solid var(--ink)"]>svg,div[style*="border: 2.5px solid var(--ink); border-radius: 4px"]>svg{animation:mo-hop 2.4s ease-in-out infinite}
+div[style*="border: 3px solid var(--ink)"]>svg:last-of-type,div[style*="border: 2.5px solid var(--ink); border-radius: 4px"]>svg:last-of-type{animation-delay:-1.2s}
+a[style*="border-radius: 999px"],button[style*="border-radius: 999px"]{transition:transform .35s cubic-bezier(.3,1.7,.5,1),translate .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,background-color .2s}
+a[style*="border-radius: 999px"]:hover,button[style*="border-radius: 999px"]:hover{transform:translateY(-3px) rotate(-1.5deg);box-shadow:0 7px 0 -1px var(--sun)}
+a[style*="border-radius: 999px"]:active,button[style*="border-radius: 999px"]:active{transform:translateY(2px) scale(.96);box-shadow:none}
+.navlinks a{background:linear-gradient(var(--brick),var(--brick)) 0 100%/0 2px no-repeat;transition:background-size .35s cubic-bezier(.2,.8,.2,1),color .2s}
+.navlinks a:hover{background-size:100% 2px}
+[data-tilt]{transform-style:preserve-3d;will-change:transform}
+[data-tilt] svg,[data-tilt] img{transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+[data-tilt]:hover svg,[data-tilt]:hover img{transform:scale(1.06)}
+.svc:hover>svg:first-child{animation:mo-wig .5s ease-in-out}
+.badge:hover .spin{animation-duration:3s}
+.mo-progress{position:fixed;left:0;top:0;width:100%;height:4px;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--brick),var(--sun),var(--teal));z-index:9998;pointer-events:none}
+.mo-cursor{position:fixed;left:0;top:0;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:var(--brick2);mix-blend-mode:multiply;pointer-events:none;z-index:9999;opacity:0;transition:transform .14s ease-out,width .3s,height .3s,margin .3s,opacity .3s;--on-dark: var(--on-strong); --ink: var(--on-strong-ink); --sun-text: var(--on-strong); --paper: var(--band-paper); --card: var(--band-paper); --muted: var(--band-muted); --brick-text: var(--band-accent); color: var(--on-dark)}
+.mo-cursor.on{opacity:.85}
+.mo-cursor.big{width:76px;height:76px;margin:-38px 0 0 -38px;opacity:.3}
+@media (hover:none){.mo-cursor{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.mo-ready .rv{opacity:1!important;transform:none!important}.mo-cursor{display:none}}
+@media print{.mo-ready .rv{opacity:1!important;transform:none!important}}
+
+/* ---- fareez.art fx: doodles, glows, colour effects, loader, theme wipe ---- */
+@keyframes fz-float{0%,100%{transform:translate(0,0) rotate(var(--r,0deg))}33%{transform:translate(12px,-18px) rotate(calc(var(--r,0deg) + 16deg))}66%{transform:translate(-10px,12px) rotate(calc(var(--r,0deg) - 12deg))}}
+@keyframes fz-hue{0%,100%{color:var(--brick)}20%{color:var(--sun)}40%{color:var(--teal)}60%{color:var(--lilac)}80%{color:var(--pink)}}
+@keyframes fz-huebg{0%,100%{background-color:var(--brick)}25%{background-color:var(--sun)}50%{background-color:var(--teal)}75%{background-color:var(--lilac)}}
+@keyframes fz-glow{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-60px,40px) scale(1.18)}100%{transform:translate(40px,-30px) scale(.92)}}
+@keyframes fz-uline{from{background-position:0% 100%}to{background-position:100% 100%}}
+@keyframes fz-shim{from{background-position:0 0}to{background-position:200% 0}}
+.fz-sec{position:relative;isolation:isolate}
+.fz-bg{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.fz-d{position:absolute;display:block;opacity:.5;animation:fz-float var(--dur,14s) ease-in-out var(--del,0s) infinite,fz-hue var(--hd,16s) linear var(--hdel,0s) infinite;translate:calc(var(--mx,0) * var(--z,1) * 1px) calc(var(--my,0) * var(--z,1) * 1px);transition:translate .9s cubic-bezier(.2,.8,.2,1)}
+.fz-d svg{display:block;width:100%;height:100%;overflow:visible}
+.fz-glow{position:absolute;display:block;border-radius:50%;filter:blur(70px);opacity:.32;animation:fz-glow var(--dur,20s) ease-in-out var(--del,0s) infinite alternate,fz-huebg var(--hd,24s) linear var(--hdel,0s) infinite}
+.th-dark .fz-glow{opacity:.22}.th-classic .fz-glow{opacity:.22}.th-dark .fz-d{opacity:.42}.th-classic .fz-d{opacity:.38}
+header a:first-child>span:first-child{animation:fz-huebg 7s ease-in-out infinite}
+h1 em{background:linear-gradient(90deg,var(--sun),var(--pink),var(--teal),var(--lilac),var(--sun)) 0 100%/50% .1em repeat-x;padding-bottom:.04em;animation:fz-uline 5s linear infinite}
+h1.rise em{animation:mo-rise 1s .2s cubic-bezier(.2,.8,.2,1) both,fz-uline 5s linear 1.2s infinite}
+.mo-progress{background:linear-gradient(90deg,var(--brick),var(--sun),var(--teal),var(--lilac),var(--brick)) 0 0/200% 100%!important;animation:fz-shim 3s linear infinite}
+/* navigation loader */
+.fz-loader{position:fixed;inset:0;z-index:10000;pointer-events:none;visibility:hidden;overflow:hidden}
+.fz-loader.fz-in,.fz-loader.fz-out{visibility:visible}
+.fz-b{position:absolute;left:-5%;width:110%;height:26%;transform:translateX(-102%) skewX(-8deg)}
+.fz-b1{top:0;background:var(--brick)}.fz-b2{top:25%;background:var(--sun)}.fz-b3{top:50%;background:var(--teal)}.fz-b4{top:75%;background:var(--lilac)}
+.fz-in .fz-b{animation:fz-bin .55s cubic-bezier(.75,0,.2,1) both}
+.fz-out .fz-b{animation:fz-bout .7s cubic-bezier(.75,0,.2,1) .45s both}
+.fz-b2{animation-delay:.07s!important}.fz-b3{animation-delay:.14s!important}.fz-b4{animation-delay:.21s!important}
+.fz-out .fz-b1{animation-delay:.45s!important}.fz-out .fz-b2{animation-delay:.52s!important}.fz-out .fz-b3{animation-delay:.59s!important}.fz-out .fz-b4{animation-delay:.66s!important}
+@keyframes fz-bin{from{transform:translateX(-102%) skewX(-8deg)}to{transform:translateX(0) skewX(-8deg)}}
+@keyframes fz-bout{from{transform:translateX(0) skewX(-8deg)}to{transform:translateX(102%) skewX(-8deg)}}
+.fz-lc{position:absolute;left:50%;top:clamp(120px,calc(50vh - 100px),360px);display:flex;flex-direction:column;align-items:center;gap:6px;padding:26px 44px 24px;border-radius:32px;background:var(--paper);color:var(--ink);border:2.5px solid var(--ink);box-shadow:7px 7px 0 var(--shadow);transform:translateX(-50%) scale(.5);opacity:0}
+.fz-in .fz-lc{animation:fz-cin .5s .32s cubic-bezier(.3,1.6,.5,1) both}
+.fz-out .fz-lc{animation:fz-cout .35s .2s ease-in both}
+@keyframes fz-cin{from{transform:translateX(-50%) scale(.5) rotate(-6deg);opacity:0}to{transform:translateX(-50%) scale(1) rotate(0);opacity:1}}
+@keyframes fz-cout{from{transform:translateX(-50%) scale(1);opacity:1}to{transform:translateX(-50%) scale(.6) rotate(6deg);opacity:0}}
+.fz-lc .fz-lb{animation:mo-hop .7s ease-in-out infinite}
+.fz-lc .fz-lq{stroke-dasharray:120;animation:fz-lq 1.1s ease-in-out infinite alternate}
+@keyframes fz-lq{from{stroke-dashoffset:120}to{stroke-dashoffset:0}}
+.fz-lt{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:30px;line-height:1}
+.fz-ls{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;opacity:.7}
+.fz-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* theme switch: circular colour wipe from the click point */
+::view-transition-old(root){animation:none}
+::view-transition-new(root){animation:fz-reveal .9s cubic-bezier(.65,0,.25,1)}
+@keyframes fz-reveal{from{clip-path:circle(0px at var(--fx,90%) var(--fy,40px))}to{clip-path:circle(150vmax at var(--fx,90%) var(--fy,40px))}}
+@media (prefers-reduced-motion:reduce){.fz-bg,.fz-loader{display:none!important}}
+</style>
+</helmet>
+<div class="{{themeClass}}" style="background: var(--paper); color: var(--ink); font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.5"><div class="fz-loader" aria-hidden="true"><i class="fz-b fz-b1"></i><i class="fz-b fz-b2"></i><i class="fz-b fz-b3"></i><i class="fz-b fz-b4"></i><div class="fz-lc"><svg width="132" height="88" viewBox="0 0 96 64" aria-hidden="true"><path class="fz-lq" d="M6 54c10-12 18-12 26 0s16 12 26 0 18-12 32-2" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/><g class="fz-lb"><path d="M34 44c-3-14 4-30 15-30s17 12 14 27c-1 5-7 8-14 8s-14-1-15-5z" fill="var(--brick)" stroke="var(--line)" stroke-width="2.5"/><circle cx="44" cy="29" r="4" fill="#fff"/><circle cx="55" cy="29" r="4" fill="#fff"/><circle cx="45" cy="30" r="2" fill="#141414"/><circle cx="56" cy="30" r="2" fill="#141414"/></g></svg><span class="fz-lt">fareez.art</span><span class="fz-ls">Drawing the next page…</span></div></div><div class="fz-sr" role="status" aria-live="polite"></div>
+<div class="mo-progress" aria-hidden="true"></div><div class="mo-cursor" aria-hidden="true"></div>
+
+<header style="border-bottom: 1px solid var(--rule)">
+<div class="pad" style="max-width: 1440px; margin: 0 auto; padding: 18px 80px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap">
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink)"><span style="width: 20px; height: 20px; border-radius: 50%; background: var(--brick); display: block; --on-dark: var(--on-strong); --ink: var(--on-strong-ink); --sun-text: var(--on-strong); --paper: var(--band-paper); --card: var(--band-paper); --muted: var(--band-muted); --brick-text: var(--band-accent); color: var(--on-dark)"></span><span style="font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 27px">fareez.art</span></a>
+<nav class="navlinks" aria-label="Main" style="display: flex; gap: 40px; font-weight: 500">
+<a href="Work.dc.html" style="text-decoration: none; color: var(--muted)">Work</a>
+<a href="Books.dc.html" aria-current="page" style="text-decoration: none; color: var(--ink); border-bottom: 2px solid var(--brick); padding-bottom: 4px">Books</a>
+<a href="Animation.dc.html" style="text-decoration: none; color: var(--muted)">Animation</a>
+<a href="Cartoons.dc.html" style="text-decoration: none; color: var(--muted)">Cartoons</a>
+<a href="Workshops.dc.html" style="text-decoration: none; color: var(--muted)">Workshops</a>
+<a href="About.dc.html" style="text-decoration: none; color: var(--muted)">About</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 16px"><div class="fz-theme" role="group" aria-label="Colour theme"><button type="button" class="fz-tb" onClick="{{setBright}}" aria-pressed="{{brightPressed}}" title="Bright (Crayon Box)"><span class="fz-dot" style="background: #FFD43B" aria-hidden="true"></span><span class="fz-lbl">Bright</span></button><button type="button" class="fz-tb" onClick="{{setDark}}" aria-pressed="{{darkPressed}}" title="Dark (Night Story)"><span class="fz-dot" style="background: #1B2340" aria-hidden="true"></span><span class="fz-lbl">Dark</span></button><button type="button" class="fz-tb" onClick="{{setClassic}}" aria-pressed="{{classicPressed}}" title="Classic (Heritage Ink)"><span class="fz-dot" style="background: #1F4D3A" aria-hidden="true"></span><span class="fz-lbl">Classic</span></button></div>
+<a href="Contact.dc.html" style="text-decoration: none; background: var(--btn); color: var(--on-dark); padding: 14px 26px; border-radius: 999px; font-weight: 600; --on-dark: var(--btn-fg)">Commission me →</a>
+</div>
+</div>
+</header>
+
+<section class="fz-sec" style="background: var(--sun); --ink: var(--on-pale); --muted: var(--on-pale-muted); --paper: var(--on-pale-paper); --card: var(--on-pale-paper); --brick-text: var(--on-pale-accent); --rule: var(--on-pale-rule); color: var(--ink)"><div class="fz-bg" aria-hidden="true"><span class="fz-d" style="left: 1.2%; top: 5.0%; width: 52px; height: 52px; --r: 26deg; --dur: 14.3s; --del: -1.6s; --hd: 19.0s; --hdel: -12.4s; --z: 0.6"><svg viewBox="0 0 40 40"><path d="M20 6l14 26H6z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="fz-d" style="left: 93.2%; top: 22.8%; width: 49px; height: 49px; --r: 28deg; --dur: 15.6s; --del: -9.8s; --hd: 17.7s; --hdel: -5.2s; --z: 1.4"><svg viewBox="0 0 40 40"><path d="M8 31c-3-12 3-25 13-25s15 10 12 22c-1 5-6 8-12 8S9 36 8 31z" fill="currentColor"/><circle cx="16" cy="19" r="3.3" fill="#fff"/><circle cx="25" cy="19" r="3.3" fill="#fff"/><circle cx="16.7" cy="19.7" r="1.6" fill="#141414"/><circle cx="25.7" cy="19.7" r="1.6" fill="#141414"/></svg></span><span class="fz-d" style="left: 7.5%; top: 47.2%; width: 59px; height: 59px; --r: 26deg; --dur: 12.6s; --del: -11.7s; --hd: 18.9s; --hdel: -14.1s; --z: 0.6"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="4"/></svg></span><span class="fz-d" style="left: 92.9%; top: 57.4%; width: 46px; height: 46px; --r: -1deg; --dur: 13.8s; --del: -9.4s; --hd: 21.9s; --hdel: -7.3s; --z: 0.6"><svg viewBox="0 0 40 40"><path d="M26 5a15 15 0 1 0 9 22A12 12 0 0 1 26 5z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 8.5%; top: 75.0%; width: 44px; height: 44px; --r: -5deg; --dur: 11.5s; --del: -5.5s; --hd: 21.8s; --hdel: -12.6s; --z: -0.7"><svg viewBox="0 0 40 40"><path d="M20 3l4.9 10.6 11.6 1.3-8.6 7.9 2.4 11.4L20 28.4 9.7 34.2l2.4-11.4L3.5 14.9l11.6-1.3z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 94.9%; top: 92.0%; width: 36px; height: 36px; --r: -26deg; --dur: 11.0s; --del: -9.0s; --hd: 21.7s; --hdel: -14.5s; --z: 0.6"><svg viewBox="0 0 40 40"><g fill="currentColor"><circle cx="9" cy="12" r="4"/><circle cx="24" cy="9" r="3"/><circle cx="17" cy="27" r="5"/><circle cx="32" cy="24" r="3.5"/></g></svg></span><span class="fz-glow" style="left: 58%; top: -12%; width: 560px; height: 560px; --dur: 18s; --del: -0s; --hd: 20s; --hdel: -0s"></span><span class="fz-glow" style="left: 78%; top: 40%; width: 440px; height: 440px; --dur: 22s; --del: -5s; --hd: 26s; --hdel: -7s"></span><span class="fz-glow" style="left: 8%; top: 62%; width: 360px; height: 360px; --dur: 26s; --del: -10s; --hd: 32s; --hdel: -14s"></span></div>
+<div class="pad" style="max-width: 1440px; margin: 0 auto; padding: 80px 80px 72px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px">
+<div>
+<p style="margin: 0 0 18px; font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase">● By Fareez Ahmed · Available on Amazon</p>
+<h1 class="display rise" style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 112px; line-height: 1; letter-spacing: -3px">My <em>books.</em></h1>
+</div>
+<div style="max-width: 460px"><p style="margin: 0 0 22px; font-size: 20px; line-height: 1.55">Picture books about kindness, nature and being proud of who you are — plus two books for grown-ups: a memoir about getting healthy and a novel about the worries of modern life.</p><a href="https://www.amazon.com.au/s?k=fareez+ahmed" target="_blank" rel="noopener" style="display: inline-block; text-decoration: none; background: var(--btn); color: var(--on-dark); padding: 14px 26px; border-radius: 999px; font-weight: 600; --on-dark: var(--btn-fg)">All my books on Amazon ↗</a></div>
+</div>
+</section>
+
+<main class="fz-sec pad" style="max-width: 1440px; margin: 0 auto; padding: 24px 80px 96px; box-sizing: border-box"><div class="fz-bg" aria-hidden="true"><span class="fz-d" style="left: 2.6%; top: 4.8%; width: 30px; height: 30px; --r: 20deg; --dur: 15.8s; --del: -3.4s; --hd: 16.0s; --hdel: -8.4s; --z: 1.4"><svg viewBox="0 0 40 40"><path d="M3 24c5-10 9-10 12 0s7 10 11 0 8-10 11 0" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg></span><span class="fz-d" style="left: 88.6%; top: 17.4%; width: 51px; height: 51px; --r: 3deg; --dur: 11.6s; --del: -10.6s; --hd: 19.5s; --hdel: -18.6s; --z: -1.2"><svg viewBox="0 0 40 40"><path d="M3 24c5-10 9-10 12 0s7 10 11 0 8-10 11 0" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg></span><span class="fz-d" style="left: 7.5%; top: 28.7%; width: 43px; height: 43px; --r: 18deg; --dur: 12.9s; --del: -9.7s; --hd: 15.2s; --hdel: -13.8s; --z: 1.4"><svg viewBox="0 0 40 40"><path d="M3 26l6-10 6 10 6-10 6 10 6-10" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="fz-d" style="left: 89.0%; top: 44.6%; width: 43px; height: 43px; --r: 24deg; --dur: 16.8s; --del: -7.3s; --hd: 14.5s; --hdel: -4.7s; --z: -0.7"><svg viewBox="0 0 40 40"><path d="M26 5a15 15 0 1 0 9 22A12 12 0 0 1 26 5z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 6.9%; top: 53.9%; width: 53px; height: 53px; --r: 25deg; --dur: 16.0s; --del: -8.4s; --hd: 18.5s; --hdel: -7.1s; --z: 0.6"><svg viewBox="0 0 40 40"><g fill="currentColor"><circle cx="9" cy="12" r="4"/><circle cx="24" cy="9" r="3"/><circle cx="17" cy="27" r="5"/><circle cx="32" cy="24" r="3.5"/></g></svg></span><span class="fz-d" style="left: 95.3%; top: 66.1%; width: 51px; height: 51px; --r: -11deg; --dur: 13.2s; --del: -8.3s; --hd: 16.6s; --hdel: -15.7s; --z: 1"><svg viewBox="0 0 40 40"><path d="M20 6l14 26H6z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="fz-d" style="left: 0.6%; top: 83.8%; width: 57px; height: 57px; --r: -23deg; --dur: 15.3s; --del: -2.8s; --hd: 15.1s; --hdel: -5.7s; --z: -0.7"><svg viewBox="0 0 40 40"><path d="M3 26l6-10 6 10 6-10 6 10 6-10" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="fz-d" style="left: 88.2%; top: 92.0%; width: 59px; height: 59px; --r: 23deg; --dur: 12.7s; --del: -5.4s; --hd: 20.5s; --hdel: -8.3s; --z: 0.6"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="4"/></svg></span></div>
+
+<article class="rv" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center; padding: 72px 0; border-bottom: 1px solid var(--rule)">
+<a href="https://www.amazon.com.au/dp/B0FX2LLRVG" target="_blank" rel="noopener" data-tilt data-speed="0.07" aria-label="Grandfather's Blessing on Amazon (opens in a new tab)" style="flex: 0 1 340px; position: relative; aspect-ratio: 5 / 8; border-radius: 6px; overflow: hidden; box-shadow: 0 18px 40px rgba(28,27,25,.2); text-decoration: none">
+<img src="/_blob/83516490756394472e65ab7101820288" alt="" width="688" height="1100" style="display: block; width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; left: 0; top: 0; bottom: 0; width: 16px; background: rgba(28,27,25,.22)"></span>
+</a>
+<div style="flex: 1 1 480px; min-width: 0; max-width: 720px">
+<p style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--brick-text)">Newest · Picture book</p>
+<h2 class="h2 rv" style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1.02; letter-spacing: -1.5px">Grandfather's Blessing</h2>
+<p style="margin: 10px 0 0; font-family: Fraunces, Georgia, serif; font-style: italic; font-size: 26px; color: var(--ink)">The Gift From The Heart</p>
+<p style="margin: 20px 0 0; font-size: 20px; line-height: 1.55; color: var(--muted)">A warm, heartfelt Islamic story for children aged 4 to 10 — written to grow kindness, emotional intelligence and a sense of the gifts we pass down.</p>
+<dl style="margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 32px; font-size: 15px"><div><dt style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Ages</dt><dd style="margin: 4px 0 0">4–10</dd></div><div><dt style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Format</dt><dd style="margin: 4px 0 0">Paperback</dd></div><div><dt style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Year</dt><dd style="margin: 4px 0 0">2025</dd></div></dl>
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://www.amazon.com.au/dp/B0FX2LLRVG" target="_blank" rel="noopener" style="text-decoration: none; background: var(--btn); color: var(--on-dark); padding: 14px 26px; border-radius: 999px; font-weight: 600; --on-dark: var(--btn-fg)">Buy on Amazon ↗<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)"> (opens in a new tab)</span></a><a href="Workshops.dc.html" style="text-decoration: none; border: 1.5px solid var(--ink); padding: 13px 24px; border-radius: 999px; font-weight: 600">Book a reading</a></div>
+</div>
+</article>
+
+<article class="rv" style="display: flex; flex-wrap: wrap-reverse; gap: 64px; align-items: center; padding: 72px 0; border-bottom: 1px solid var(--rule)">
+<div style="flex: 1 1 480px; min-width: 0; max-width: 720px">
+<p style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Picture book</p>
+<h2 class="h2 rv" style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1.02; letter-spacing: -1.5px">I'm Not a Koala!</h2>
+<p style="margin: 10px 0 0; font-family: Fraunces, Georgia, serif; font-style: italic; font-size: 26px; color: var(--ink)">A Story About Being Proud of Who You Are</p>
+<p style="margin: 20px 0 0; font-size: 20px; line-height: 1.55; color: var(--muted)">A story about being proud of who you are, set in the Australian bush and told in full-colour pictures.</p>
+<dl style="margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 32px; font-size: 15px"><div><dt style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Ages</dt><dd style="margin: 4px 0 0">[AGE RANGE]</dd></div><div><dt style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Format</dt><dd style="margin: 4px 0 0">Paperback</dd></div><div><dt style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Year</dt><dd style="margin: 4px 0 0">[YEAR]</dd></div></dl>
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://www.amazon.com.au/dp/176464610X" target="_blank" rel="noopener" style="text-decoration: none; background: var(--btn); color: var(--on-dark); padding: 14px 26px; border-radius: 999px; font-weight: 600; --on-dark: var(--btn-fg)">Buy on Amazon ↗<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)"> (opens in a new tab)</span></a><a href="Workshops.dc.html" style="text-decoration: none; border: 1.5px solid var(--ink); padding: 13px 24px; border-radius: 999px; font-weight: 600">Book a reading</a></div>
+</div>
+<a href="https://www.amazon.com.au/dp/176464610X" target="_blank" rel="noopener" data-tilt data-speed="0.07" aria-label="I'm Not a Koala! on Amazon (opens in a new tab)" style="flex: 0 1 340px; position: relative; aspect-ratio: 1 / 1; border-radius: 6px; overflow: hidden; box-shadow: 0 18px 40px rgba(28,27,25,.2); text-decoration: none; margin-left: auto">
+<img src="/_blob/c27367581b15704b9a0315d6cefafe4b" alt="" width="1100" height="1100" style="display: block; width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; left: 0; top: 0; bottom: 0; width: 16px; background: rgba(28,27,25,.22)"></span>
+</a>
+</article>
+
+<article class="rv" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center; padding: 72px 0; border-bottom: 1px solid var(--rule)">
+<a href="https://www.amazon.com.au/dp/B09RLY9MPK" target="_blank" rel="noopener" data-tilt data-speed="0.07" aria-label="Every Drop Matters on Amazon (opens in a new tab)" style="flex: 0 1 340px; position: relative; aspect-ratio: 2 / 3; border-radius: 6px; overflow: hidden; box-shadow: 0 18px 40px rgba(28,27,25,.2); text-decoration: none">
+<img src="/_blob/f893330cb4dce6ee8b9e5eff3ac2dab4" alt="" width="733" height="1100" style="display: block; width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; left: 0; top: 0; bottom: 0; width: 16px; background: rgba(28,27,25,.22)"></span>
+</a>
+<div style="flex: 1 1 480px; min-width: 0; max-width: 720px">
+<p style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Picture book · Author &amp; illustrator</p>
+<h2 class="h2 rv" style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1.02; letter-spacing: -1.5px">Every Drop Matters</h2>
+
+<p style="margin: 20px 0 0; font-size: 20px; line-height: 1.55; color: var(--muted)">A picture book about saving water, written with Dr. Muqaddas Tariq and illustrated by Fareez — small ways little readers can look after every drop.</p>
+<dl style="margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 32px; font-size: 15px"><div><dt style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Written with</dt><dd style="margin: 4px 0 0">Dr. Muqaddas Tariq</dd></div><div><dt style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Ages</dt><dd style="margin: 4px 0 0">[AGE RANGE]</dd></div><div><dt style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Year</dt><dd style="margin: 4px 0 0">2022</dd></div></dl>
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://www.amazon.com.au/dp/B09RLY9MPK" target="_blank" rel="noopener" style="text-decoration: none; background: var(--btn); color: var(--on-dark); padding: 14px 26px; border-radius: 999px; font-weight: 600; --on-dark: var(--btn-fg)">Buy on Amazon ↗<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)"> (opens in a new tab)</span></a><a href="Workshops.dc.html" style="text-decoration: none; border: 1.5px solid var(--ink); padding: 13px 24px; border-radius: 999px; font-weight: 600">Book a reading</a></div>
+</div>
+</article>
+
+<article class="rv" style="display: flex; flex-wrap: wrap-reverse; gap: 64px; align-items: center; padding: 72px 0; border-bottom: 1px solid var(--rule)">
+<div style="flex: 1 1 480px; min-width: 0; max-width: 720px">
+<p style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">For grown-ups · Memoir</p>
+<h2 class="h2 rv" style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1.02; letter-spacing: -1.5px">30 to 13</h2>
+<p style="margin: 10px 0 0; font-family: Fraunces, Georgia, serif; font-style: italic; font-size: 26px; color: var(--ink)">A Journey from Obese to Sleek</p>
+<p style="margin: 20px 0 0; font-size: 20px; line-height: 1.55; color: var(--muted)">Not a picture book: Fareez's own story of losing weight and getting healthy during Melbourne's lockdown.</p>
+<dl style="margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 32px; font-size: 15px"><div><dt style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Format</dt><dd style="margin: 4px 0 0">Kindle &amp; paperback</dd></div><div><dt style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Year</dt><dd style="margin: 4px 0 0">[YEAR]</dd></div></dl>
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://www.amazon.com.au/dp/B09NYJFGLX" target="_blank" rel="noopener" style="text-decoration: none; background: var(--btn); color: var(--on-dark); padding: 14px 26px; border-radius: 999px; font-weight: 600; --on-dark: var(--btn-fg)">Buy on Amazon ↗<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)"> (opens in a new tab)</span></a><a href="Workshops.dc.html" style="text-decoration: none; border: 1.5px solid var(--ink); padding: 13px 24px; border-radius: 999px; font-weight: 600">Book a reading</a></div>
+</div>
+<a href="https://www.amazon.com.au/dp/B09NYJFGLX" target="_blank" rel="noopener" data-tilt data-speed="0.07" aria-label="30 to 13 on Amazon (opens in a new tab)" style="flex: 0 1 340px; position: relative; aspect-ratio: 17 / 25; border-radius: 6px; overflow: hidden; box-shadow: 0 18px 40px rgba(28,27,25,.2); text-decoration: none; margin-left: auto">
+<img src="/_blob/88a7e52eacddd79d3f80c835fb2d1ade" alt="" width="748" height="1100" style="display: block; width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; left: 0; top: 0; bottom: 0; width: 16px; background: rgba(28,27,25,.22)"></span>
+</a>
+</article>
+
+<article class="rv" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center; padding: 72px 0 0">
+<a href="https://www.amazon.com.au/dp/B0HTFMLDVS" target="_blank" rel="noopener" data-tilt data-speed="0.07" aria-label="World of Worries on Amazon (opens in a new tab)" style="flex: 0 1 340px; position: relative; aspect-ratio: 5 / 8; border-radius: 6px; overflow: hidden; box-shadow: 0 18px 40px rgba(28,27,25,.2); text-decoration: none">
+<img src="/_blob/172531b22f352d00598e68a2de2116a6" alt="World of Worries cover: a man with a lantern climbs a stone stair into a glowing tunnel inside a giant silhouetted head, surrounded by floating photos, a clock and papers. Authors: Fareez Ahmed &amp; Irfan Hussain" width="688" height="1100" style="display: block; width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; left: 0; top: 0; bottom: 0; width: 16px; background: rgba(28,27,25,.22)"></span>
+</a>
+<div style="flex: 1 1 480px; min-width: 0; max-width: 720px">
+<p style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">For grown-ups · Novel</p>
+<h2 class="h2 rv" style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1.02; letter-spacing: -1.5px">World of Worries</h2>
+<p style="margin: 10px 0 0; font-family: Fraunces, Georgia, serif; font-style: italic; font-size: 26px; color: var(--ink)">The Teacher Who Disappeared</p>
+<p style="margin: 20px 0 0; font-size: 20px; line-height: 1.55; color: var(--muted)">Every generation gets a world of worries. This one got the screens, the filters, the climate maths, the rent, the panic at 2 a.m., the family group chat, and the sense that none of it is fixable by anyone in particular.</p>
+<p style="margin: 16px 0 0; font-size: 17px; line-height: 1.6; color: var(--muted)"><em>World of Worries</em> takes those ten fears and gives them to one man, in order, across ten years of his life. Alex Eren is a mathematician who learned to show his working from a teacher who then vanished, and his search for that teacher is the spine of the book. But each chapter is also a case study: one fear, one old word for how to carry it (tawakkul, hilm, shukr, dhikr), and one person who hands it to Alex at the worst possible moment.</p>
+<p style="margin: 16px 0 0; font-size: 17px; line-height: 1.6; color: var(--muted)">It is written for readers who would rather follow a story than be told something, and who suspect the old instructions might still work if someone showed them in use. The mystery is real and has an ending. The worries don’t, which is the point.</p>
+<dl style="margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 32px; font-size: 15px"><div><dt style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Written with</dt><dd style="margin: 4px 0 0">Mohammad Irfan Hussain</dd></div><div><dt style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Format</dt><dd style="margin: 4px 0 0">Paperback &amp; Kindle</dd></div><div><dt style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted)">Year</dt><dd style="margin: 4px 0 0">2026</dd></div></dl>
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://www.amazon.com.au/dp/B0HTFMLDVS" target="_blank" rel="noopener" style="text-decoration: none; background: var(--btn); color: var(--on-dark); padding: 14px 26px; border-radius: 999px; font-weight: 600; --on-dark: var(--btn-fg)">Buy on Amazon ↗<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)"> (opens in a new tab)</span></a><a href="Contact.dc.html" style="text-decoration: none; border: 1.5px solid var(--ink); padding: 13px 24px; border-radius: 999px; font-weight: 600">Ask about the book</a></div>
+</div>
+</article>
+
+</main>
+
+<section class="fz-sec" style="background: var(--teal); color: var(--on-dark); --on-dark: var(--on-strong); --ink: var(--on-strong-ink); --sun-text: var(--on-strong); --paper: var(--band-paper); --card: var(--band-paper); --muted: var(--band-muted); --brick-text: var(--band-accent)"><div class="fz-bg" aria-hidden="true"><span class="fz-d" style="left: 7.7%; top: 10.8%; width: 56px; height: 56px; --r: 7deg; --dur: 18.2s; --del: -2.9s; --hd: 17.5s; --hdel: -19.7s; --z: -0.7"><svg viewBox="0 0 40 40"><path d="M26 5a15 15 0 1 0 9 22A12 12 0 0 1 26 5z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 92.8%; top: 22.1%; width: 36px; height: 36px; --r: 17deg; --dur: 18.2s; --del: -9.6s; --hd: 15.2s; --hdel: -12.9s; --z: 1"><svg viewBox="0 0 40 40"><path d="M20 34S5 25 5 14a7.5 7.5 0 0 1 15-2 7.5 7.5 0 0 1 15 2c0 11-15 20-15 20z" fill="currentColor"/></svg></span><span class="fz-d" style="left: 3.9%; top: 42.8%; width: 60px; height: 60px; --r: 20deg; --dur: 12.6s; --del: -1.1s; --hd: 13.9s; --hdel: -12.6s; --z: 0.6"><svg viewBox="0 0 40 40"><path d="M20 6v28M6 20h28" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span><span class="fz-d" style="left: 94.1%; top: 59.5%; width: 36px; height: 36px; --r: 7deg; --dur: 11.5s; --del: -6.6s; --hd: 19.5s; --hdel: -12.4s; --z: 1"><svg viewBox="0 0 40 40"><path d="M20 6l14 26H6z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="fz-d" style="left: 8.6%; top: 79.6%; width: 55px; height: 55px; --r: -22deg; --dur: 17.3s; --del: -5.8s; --hd: 18.0s; --hdel: -1.9s; --z: -0.7"><svg viewBox="0 0 40 40"><g fill="currentColor"><circle cx="9" cy="12" r="4"/><circle cx="24" cy="9" r="3"/><circle cx="17" cy="27" r="5"/><circle cx="32" cy="24" r="3.5"/></g></svg></span><span class="fz-d" style="left: 90.2%; top: 86.5%; width: 31px; height: 31px; --r: 23deg; --dur: 13.2s; --del: -9.6s; --hd: 17.7s; --hdel: -9.8s; --z: 1"><svg viewBox="0 0 40 40"><path d="M20 3l4.9 10.6 11.6 1.3-8.6 7.9 2.4 11.4L20 28.4 9.7 34.2l2.4-11.4L3.5 14.9l11.6-1.3z" fill="currentColor"/></svg></span></div>
+<div class="pad" style="max-width: 1440px; margin: 0 auto; padding: 80px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 40px">
+<div style="flex: 1 1 560px">
+<p style="margin: 0 0 14px; font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase">Schools &amp; libraries</p>
+<h2 class="h2 rv" style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 64px; line-height: 1.02; letter-spacing: -1.5px">Read-alouds &amp; <em style="color: var(--sun-text)">live drawing.</em></h2>
+<p style="margin: 20px 0 0; max-width: 620px; font-size: 20px; line-height: 1.55">A story, a few big drawings made on the spot, and a chance for kids to invent a character of their own.</p>
+</div>
+<a href="Workshops.dc.html" style="text-decoration: none; background: var(--paper); color: var(--ink); padding: 16px 30px; border-radius: 999px; font-weight: 600">See workshops →</a>
+</div>
+</section>
+
+<footer style="background: var(--band); color: var(--on-dark); --paper: var(--band-paper); --ink: var(--band-ink); --card: var(--band-paper); --muted: var(--band-muted); --brick-text: var(--band-accent)">
+<div class="pad" style="max-width: 1440px; margin: 0 auto; padding: 36px 80px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px">
+<span style="font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 24px">fareez.art</span>
+<nav aria-label="Social" style="display: flex; flex-wrap: wrap; gap: 24px; font-family: 'Space Mono', monospace; font-size: 13px"><a href="#" style="color: var(--on-dark); text-decoration: none">Instagram ↗</a><a href="#" style="color: var(--on-dark); text-decoration: none">YouTube ↗</a><a href="#" style="color: var(--on-dark); text-decoration: none">Behance ↗</a></nav>
+<span style="font-size: 14px; color: var(--muted2)">© 2026 Fareez. Drawn by hand, mostly.</span>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4260}}'>
+class Component extends DCLogic {
+  componentDidMount() {
+    this._themeInit();
+    this._fxInit();
+    this._moStop = this._motion();
+  }
+  componentWillUnmount() {
+    this._themeStop();
+    if (this._fxStop) this._fxStop();
+    if (this._moStop) this._moStop();
+  }
+  _motion() {
+    const doc = document;
+    const win = window;
+    const offs = [];
+    const on = (t, ev, fn, o) => { t.addEventListener(ev, fn, o); offs.push(() => t.removeEventListener(ev, fn, o)); };
+    const reduce = !!(win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    doc.documentElement.classList.add('mo-ready');
+    const se = () => doc.scrollingElement || doc.documentElement;
+
+    // Reveal on scroll, staggered among siblings; also catches cards re-rendered by filters.
+    const seen = new WeakSet();
+    const io = (!reduce && 'IntersectionObserver' in win)
+      ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' })
+      : null;
+    if (io) offs.push(() => io.disconnect());
+    const scan = () => {
+      doc.querySelectorAll('.rv').forEach((el) => {
+        if (seen.has(el)) return;
+        seen.add(el);
+        const sib = el.parentNode ? Array.prototype.filter.call(el.parentNode.children, (c) => c.classList && c.classList.contains('rv')) : [];
+        el.style.transitionDelay = (Math.max(0, sib.indexOf(el)) % 6) * 90 + 'ms';
+        if (io) io.observe(el); else el.classList.add('in');
+      });
+    };
+    scan();
+    const revealAll = () => doc.querySelectorAll('.rv').forEach((el) => el.classList.add('in'));
+    const t0 = win.setTimeout(() => { if (se().scrollHeight <= (win.innerHeight || 0) + 40) revealAll(); }, 700);
+    offs.push(() => win.clearTimeout(t0));
+    on(win, 'beforeprint', revealAll);
+
+    // Parallax ([data-speed], measured against the parent) and the scroll progress bar.
+    let ticking = false;
+    const base = new WeakMap();
+    const update = () => {
+      ticking = false;
+      const h = win.innerHeight || 800;
+      doc.querySelectorAll('[data-speed]').forEach((el) => {
+        const sp = parseFloat(el.getAttribute('data-speed')) || 0;
+        const r = el.parentElement.getBoundingClientRect();
+        const c = r.top + r.height / 2 - h / 2;
+        if (!base.has(el)) base.set(el, Math.max(0, Math.min(c, h / 2)));
+        const d = Math.max(-h, Math.min(h, c - base.get(el)));
+        el.style.translate = '0 ' + (-d * sp).toFixed(1) + 'px';
+      });
+      const pr = doc.querySelector('.mo-progress');
+      if (pr) {
+        const s = se();
+        const max = s.scrollHeight - h;
+        pr.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, s.scrollTop / max) : 0) + ')';
+      }
+    };
+    const onScroll = () => { if (!ticking) { ticking = true; win.requestAnimationFrame(update); } };
+    if (!reduce) {
+      on(doc, 'scroll', onScroll, { passive: true, capture: true });
+      on(win, 'resize', onScroll);
+      update();
+    }
+
+    if ('MutationObserver' in win) {
+      const mo = new MutationObserver(() => { scan(); onScroll(); });
+      mo.observe(doc.body, { childList: true, subtree: true });
+      offs.push(() => mo.disconnect());
+    }
+
+    // Pointer: cursor blob, 3D tilt on [data-tilt], magnetic pill buttons.
+    if (!reduce) {
+      const cur = doc.querySelector('.mo-cursor');
+      let tiltEl = null;
+      let magEl = null;
+      const resetTilt = () => { if (tiltEl) { tiltEl.style.transition = 'transform .6s cubic-bezier(.2,.8,.2,1)'; tiltEl.style.transform = ''; tiltEl = null; } };
+      const resetMag = () => { if (magEl) { magEl.style.translate = ''; magEl = null; } };
+      on(doc, 'pointermove', (e) => {
+        if (e.pointerType && e.pointerType !== 'mouse') return;
+        const tg = e.target && e.target.closest ? e.target : null;
+        if (cur) {
+          cur.classList.add('on');
+          cur.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)';
+          cur.classList.toggle('big', !!(tg && tg.closest('a,button')));
+        }
+        const t = tg ? tg.closest('[data-tilt]') : null;
+        if (tiltEl && tiltEl !== t) resetTilt();
+        if (t) {
+          const r = t.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - 0.5;
+          const y = (e.clientY - r.top) / r.height - 0.5;
+          t.style.transition = 'transform .12s ease-out';
+          t.style.transform = 'perspective(900px) rotateY(' + (x * 12).toFixed(2) + 'deg) rotateX(' + (-y * 12).toFixed(2) + 'deg) translateY(-6px)';
+          tiltEl = t;
+        }
+        const m = tg ? tg.closest('a[style*="border-radius: 999px"],button[style*="border-radius: 999px"]') : null;
+        if (magEl && magEl !== m) resetMag();
+        if (m) {
+          const r = m.getBoundingClientRect();
+          m.style.translate = ((e.clientX - r.left - r.width / 2) * 0.22).toFixed(1) + 'px ' + ((e.clientY - r.top - r.height / 2) * 0.35).toFixed(1) + 'px';
+          magEl = m;
+        }
+      }, { passive: true });
+      on(doc.documentElement, 'mouseleave', () => { if (cur) cur.classList.remove('on'); resetTilt(); resetMag(); });
+    }
+
+    return () => offs.forEach((f) => f());
+  }
+  _pageVals() {
+    return {};
+  }
+
+  _fxInit() {
+    const doc = document, win = window, SELF = 'Books.dc.html';
+    const reduce = !!(win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    const L = doc.querySelector('.fz-loader'), sr = doc.querySelector('.fz-sr');
+    const timers = [];
+    const later = (fn, ms) => { timers.push(win.setTimeout(fn, ms)); };
+    const out = () => { if (!L) return; L.classList.remove('fz-in'); L.classList.add('fz-out'); later(() => L.classList.remove('fz-out'), 1500); if (sr) sr.textContent = ''; };
+    let came = false;
+    try { came = win.sessionStorage.getItem('fz-nav') === '1'; win.sessionStorage.removeItem('fz-nav'); } catch (e) {}
+    if (L && came && !reduce) { L.classList.add('fz-in'); later(out, 260); }
+    const onClick = (e) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a || a.target === '_blank') return;
+      const href = a.getAttribute('href') || '';
+      const page = href.split('#')[0];
+      if (!/\.dc\.html$/.test(page) || page === SELF) return;
+      try { win.sessionStorage.setItem('fz-nav', '1'); } catch (err) {}
+      if (!L || reduce) return;
+      L.classList.remove('fz-out'); void L.offsetWidth; L.classList.add('fz-in');
+      if (sr) sr.textContent = 'Loading page';
+      later(out, 1800);
+    };
+    // Doodles drift a little against the pointer.
+    let raf = 0, px = 0, py = 0;
+    const onMove = (e) => {
+      px = ((e.clientX / (win.innerWidth || 1)) - 0.5) * -24; py = ((e.clientY / (win.innerHeight || 1)) - 0.5) * -24;
+      if (!raf) raf = win.requestAnimationFrame(() => { raf = 0; const st = doc.documentElement.style; st.setProperty('--mx', px.toFixed(1)); st.setProperty('--my', py.toFixed(1)); });
+    };
+    doc.addEventListener('click', onClick, true);
+    if (!reduce) doc.addEventListener('mousemove', onMove, { passive: true });
+    this._fxStop = () => { doc.removeEventListener('click', onClick, true); doc.removeEventListener('mousemove', onMove); timers.forEach((t) => win.clearTimeout(t)); if (raf) win.cancelAnimationFrame(raf); };
+  }
+  _themeInit() {
+    let t = 'bright';
+    try { t = window.localStorage.getItem('fz-theme') || 'bright'; } catch (e) {}
+    if (t !== (this.state && this.state.theme)) this.setState({ theme: t });
+    this._onThemeStore = (e) => { if (e.key === 'fz-theme' && e.newValue) this.setState({ theme: e.newValue }); };
+    try { window.addEventListener('storage', this._onThemeStore); } catch (e) {}
+  }
+  _themeStop() {
+    try { window.removeEventListener('storage', this._onThemeStore); } catch (e) {}
+  }
+  _setTheme(t, e) {
+    const doc = document, win = window;
+    try { win.localStorage.setItem('fz-theme', t); } catch (err) {}
+    const cur = (this.state && this.state.theme) || 'bright';
+    const reduce = !!(win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    if (t === cur || reduce || typeof doc.startViewTransition !== 'function') { this.setState({ theme: t }); return; }
+    const x = e && typeof e.clientX === 'number' && e.clientX ? e.clientX : (win.innerWidth || 1200) - 160;
+    const y = e && typeof e.clientY === 'number' && e.clientY ? e.clientY : 40;
+    doc.documentElement.style.setProperty('--fx', x + 'px');
+    doc.documentElement.style.setProperty('--fy', y + 'px');
+    try {
+      doc.startViewTransition(() => new Promise((res) => { this.setState({ theme: t }); win.requestAnimationFrame(() => win.requestAnimationFrame(res)); }));
+    } catch (err) { this.setState({ theme: t }); }
+  }
+  _themeVals() {
+    const t = (this.state && this.state.theme) || 'bright';
+    return {
+      themeClass: 'fz th-' + t,
+      brightPressed: t === 'bright' ? 'true' : 'false',
+      darkPressed: t === 'dark' ? 'true' : 'false',
+      classicPressed: t === 'classic' ? 'true' : 'false',
+      setBright: (e) => this._setTheme('bright', e),
+      setDark: (e) => this._setTheme('dark', e),
+      setClassic: (e) => this._setTheme('classic', e),
+    };
+  }
+  renderVals() {
+    return Object.assign({}, this._pageVals(), this._themeVals());
+  }
+}
+</script>
+</body>
+</html>
