@@ -153,7 +153,7 @@ h1.rise em{animation:mo-rise 1s .2s cubic-bezier(.2,.8,.2,1) both,fz-uline 5s li
 
 <div style="margin-top: 48px; display: flex; flex-wrap: wrap; gap: 48px 28px">
 <sc-for list="{{items}}" as="w" hint-placeholder-count="9">
-<a href="{{w.href}}" class="card rv" style="flex: 1 1 340px; max-width: 420px; display: flex; flex-direction: column; gap: 14px; text-decoration: none; color: var(--ink)">
+<a href="{{w.href}}" target="{{w.target}}" rel="{{w.rel}}" class="card rv" style="flex: 1 1 340px; max-width: 420px; display: flex; flex-direction: column; gap: 14px; text-decoration: none; color: var(--ink)">
 <div class="art" data-tilt style="position: relative; aspect-ratio: 4 / 3; border-radius: 18px; overflow: hidden; background: var(--tint)">
 <sc-if value="{{w.hills}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="400" height="300" fill="var(--sky)"/><circle cx="300" cy="80" r="40" fill="var(--sun)"/><g fill="#fff" opacity=".92"><ellipse cx="110" cy="70" rx="50" ry="22"/><circle cx="96" cy="58" r="19"/><circle cx="124" cy="56" r="24"/></g><path d="M0 190Q100 140 220 180T400 160V300H0Z" fill="#7FB069"/><path d="M0 240Q140 190 280 230T400 220V300H0Z" fill="var(--teal)"/><ellipse cx="240" cy="246" rx="26" ry="29" fill="var(--brick2)"/><circle cx="231" cy="240" r="7" fill="#fff"/><circle cx="249" cy="240" r="7" fill="#fff"/><circle cx="233" cy="241" r="3.5" fill="var(--line)"/><circle cx="251" cy="241" r="3.5" fill="var(--line)"/></svg></sc-if>
 <sc-if value="{{w.moon}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block"><rect width="400" height="300" fill="var(--night)"/><g fill="var(--art-paper)"><circle cx="40" cy="40" r="2"/><circle cx="120" cy="90" r="1.5"/><circle cx="360" cy="40" r="2"/><circle cx="80" cy="150" r="1.5"/></g><circle cx="250" cy="110" r="62" fill="var(--sun)"/><path d="M220 106q8 8 16 0M262 106q8 8 16 0" stroke="var(--line)" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="220" cy="126" r="8" fill="var(--pink)"/><circle cx="280" cy="126" r="8" fill="var(--pink)"/><path d="M0 240Q120 198 240 228T400 210V300H0Z" fill="var(--night2)"/><rect x="64" y="200" width="60" height="44" fill="var(--night3)"/><path d="M56 200L94 172L132 200Z" fill="var(--brick2)"/><rect x="84" y="212" width="16" height="16" fill="var(--sun)"/></svg></sc-if>
@@ -167,7 +167,7 @@ h1.rise em{animation:mo-rise 1s .2s cubic-bezier(.2,.8,.2,1) both,fz-uline 5s li
 <sc-if value="{{w.play}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display: block; position: absolute; inset: 0"><circle cx="200" cy="150" r="34" fill="var(--art-paper)"/><path d="M190 134L218 150L190 166Z" fill="var(--line)"/></svg></sc-if>
 <span style="position: absolute; left: 16px; top: 16px; background: var(--paper); border-radius: 999px; padding: 5px 12px; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1px; text-transform: uppercase">{{w.tag}}</span>
 </div>
-<div style="display: flex; justify-content: space-between; gap: 12px"><div><div style="font-weight: 600; font-size: 19px">{{w.title}}</div><div style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted)">{{w.meta}}</div></div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M7 17L17 7M8 7h9v9"/></svg></div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><div><div style="font-weight: 600; font-size: 19px">{{w.title}}<sc-if value="{{w.ext}}" hint-placeholder-val="{{ false }}"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (on Amazon, opens in a new tab)</span></sc-if></div><div style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted)">{{w.meta}}</div></div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M7 17L17 7M8 7h9v9"/></svg></div>
 </a>
 </sc-for>
 </div>
@@ -310,9 +310,10 @@ class Component extends DCLogic {
   _pageVals() {
     const all = [
       { title: 'Sunday Hills', meta: 'Illustration · Gouache', tag: 'Illustration', kind: 'Illustration', art: 'hills', href: '#' },
-      { title: "The Moon Who Couldn't Sleep", meta: 'Picture book · Author + illustrator', tag: 'Picture book', kind: 'Picture books', art: 'moon', href: 'Book.dc.html' },
+      { title: "Grandfather's Blessing", meta: "Picture book \u00b7 2025", tag: 'Picture book', kind: 'Picture books', art: 'pic', pic: "/_blob/83516490756394472e65ab7101820288", alt: "Cover of Grandfather's Blessing", href: "https://www.amazon.com.au/dp/B0FX2LLRVG", ext: true },
+      { title: "I'm Not a Koala!", meta: "Picture book", tag: 'Picture book', kind: 'Picture books', art: 'pic', pic: "/_blob/c27367581b15704b9a0315d6cefafe4b", alt: "Cover of I'm Not a Koala!", href: "https://www.amazon.com.au/dp/176464610X", ext: true },
+      { title: "Every Drop Matters", meta: "Picture book \u00b7 Author + illustrator", tag: 'Picture book', kind: 'Picture books', art: 'pic', pic: "/_blob/f893330cb4dce6ee8b9e5eff3ac2dab4", alt: "Cover of Every Drop Matters", href: "https://www.amazon.com.au/dp/B09RLY9MPK", ext: true },
       { title: 'Deep Blue Hello', meta: 'Animated short', tag: 'Animation', kind: 'Animation', art: 'sea', href: 'Animation.dc.html', play: true },
-      { title: 'Mrs. Whiskers Goes Out', meta: 'Picture book · Cartoon character', tag: 'Picture book', kind: 'Picture books', art: 'cat', href: 'Books.dc.html' },
       { title: 'Paper City', meta: 'Editorial illustration', tag: 'Editorial', kind: 'Illustration', art: 'city', href: '#' },
       { title: 'Night Garden', meta: 'Poster · Screen print', tag: 'Illustration', kind: 'Illustration', art: 'garden', href: '#' },
       { title: "The Pink Building", meta: "Illustration \u00b7 Reflect", tag: "Illustration", kind: "Illustration", art: 'pic', pic: '/images/cartoons/reflect-01-sm.jpg', alt: "A pink building with arched windows, white steps and a purple plant in a pot, under a blue sky and an orange sun.", href: 'Cartoons.dc.html#illustrations' },
@@ -336,7 +337,7 @@ class Component extends DCLogic {
     }));
     const arts = ['hills', 'moon', 'sea', 'cat', 'city', 'garden', 'duo', 'blobs'];
     const items = all.filter((w) => f === 'All' || w.kind === f).map((w) => {
-      const o = Object.assign({}, w, { play: !!w.play, hasPic: !!w.pic, pic: w.pic || '', alt: w.alt || '' });
+      const o = Object.assign({}, w, { play: !!w.play, hasPic: !!w.pic, pic: w.pic || '', alt: w.alt || '', ext: !!w.ext, target: w.ext ? '_blank' : '_self', rel: w.ext ? 'noopener' : '' });
       arts.forEach((a) => { o[a] = w.art === a; });
       return o;
     });
