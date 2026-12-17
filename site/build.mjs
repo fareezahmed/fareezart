@@ -59,6 +59,10 @@ const PAGES = {
     out: 'workshops.html', url: '/workshops.html', title: `Mentoring & workshops — ${SITE}`,
     description: 'One-to-one mentoring for illustrators and first-time authors, and hands-on drawing workshops for schools, libraries, festivals and teams.',
   },
+  'Reflections.dc.html': {
+    out: 'reflections.html', url: '/reflections.html', title: `Reflections — ${SITE}`,
+    description: 'Short reflections on extraordinary people and the films about them: what they did, what it cost, and what you and I could take from it.',
+  },
   'About.dc.html': {
     out: 'about.html', url: '/about.html', title: `About Fareez — ${SITE}`,
     description: "Hi, I'm Fareez — an illustrator, author and animator. I've been drawing since I could hold a crayon, and I never stopped.",
