@@ -53,7 +53,7 @@ const PAGES = {
   },
   'Cartoons.dc.html': {
     out: 'cartoons.html', url: '/cartoons.html', title: `Cartoons — ${SITE}`,
-    description: 'Two friends, one sketchbook and a lot of misunderstandings. Four panels, every week.',
+    description: 'Reflect Cartoons by Fareez Ahmed: cartoons on news, politics and community, made to get you thinking about the idea inside each one.',
   },
   'Workshops.dc.html': {
     out: 'workshops.html', url: '/workshops.html', title: `Mentoring & workshops — ${SITE}`,
