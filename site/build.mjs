@@ -43,10 +43,6 @@ const PAGES = {
     out: 'books.html', url: '/books.html', title: `My books — ${SITE}`,
     description: 'Picture books about kindness, nature and being proud of who you are — plus two books for grown-ups: a memoir about getting healthy and a novel about the worries of modern life.',
   },
-  'Book.dc.html': {
-    out: 'book.html', url: '/book.html', title: `The Moon Who Couldn't Sleep — ${SITE}`,
-    description: 'Every night the Moon watches the whole town fall asleep — everyone except itself. So one night it climbs down to find out how sleeping is done.',
-  },
   'Animation.dc.html': {
     out: 'animation.html', url: '/animation.html', title: `Animation — ${SITE}`,
     description: 'Short films, cartoon episodes and book trailers — drawn frame by frame, then brought to life.',
