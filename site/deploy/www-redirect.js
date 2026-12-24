@@ -1,13 +1,15 @@
 // CloudFront Function (viewer request) on the fareez.art distribution, published as "fareez-art-www-redirect".
 // Sends any www.fareez.art address to the same page on fareez.art with a permanent (301) redirect,
-// so search engines see one copy of the site. Every other request passes through unchanged.
+// and /index.html to /, so search engines see one copy of each page. Every other request passes
+// through unchanged.
 // It is not deployed by the GitHub workflow. To change it, update the function in the CloudFront console
 // (or with `aws cloudfront update-function` and `publish-function`), then copy the new code here.
 
 function handler(event) {
   var request = event.request;
   var host = request.headers.host && request.headers.host.value;
-  if (host !== 'www.fareez.art') return request;
+  var isIndex = request.uri === '/index.html';
+  if (host !== 'www.fareez.art' && !isIndex) return request;
 
   var qs = [];
   var params = request.querystring;
@@ -23,7 +25,7 @@ function handler(event) {
     statusCode: 301,
     statusDescription: 'Moved Permanently',
     headers: {
-      location: { value: 'https://fareez.art' + request.uri + (qs.length ? '?' + qs.join('&') : '') },
+      location: { value: 'https://fareez.art' + (isIndex ? '/' : request.uri) + (qs.length ? '?' + qs.join('&') : '') },
       'cache-control': { value: 'public, max-age=86400' },
     },
   };
