@@ -28,8 +28,8 @@ fareez.art is served from the S3 bucket `fareezart` through CloudFront (distribu
 
 `upload.sh` removes files that are no longer in the build. Missing pages show `404.html`.
 
-www.fareez.art is sent to the same page on fareez.art with a permanent (301) redirect, by the
-CloudFront Function `fareez-art-www-redirect` (`deploy/www-redirect.js`). It is set up in AWS, not
+www.fareez.art is sent to the same page on fareez.art, and `/index.html` to `/`, with a permanent
+(301) redirect, by the CloudFront Function `fareez-art-www-redirect` (`deploy/www-redirect.js`). It is set up in AWS, not
 by the workflow, so a change to that file needs publishing to CloudFront by hand.
 
 ## How it works
